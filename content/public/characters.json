@@ -1,0 +1,551 @@
+[
+  {
+    "id": "emily",
+    "name": "Emily",
+    "voice": {
+      "name": "Gacrux",
+      "style": "About seventy, generous and autocratic; in the film, faint and dying."
+    },
+    "positions": []
+  },
+  {
+    "id": "poirot",
+    "name": "Poirot",
+    "voice": {
+      "name": "Iapetus",
+      "style": "A small, neat Belgian: formal English with French phrases, precise and calm."
+    },
+    "positions": [],
+    "profile": {
+      "relation": "Once the finest detective in Belgium."
+    }
+  },
+  {
+    "id": "alfred",
+    "name": "Alfred",
+    "voice": {
+      "name": "Algieba",
+      "style": "Watchful, smooth and deferential, with a deep, unctuous English voice; cold and patient underneath, never raising his voice."
+    },
+    "positions": [
+      {
+        "area": "A05"
+      },
+      {
+        "when": {
+          "flag": "EV1"
+        },
+        "area": "A04"
+      },
+      {
+        "when": {
+          "all": [
+            {
+              "flag": "EV2"
+            },
+            {
+              "not": {
+                "found": "PO4"
+              }
+            }
+          ]
+        },
+        "area": ""
+      }
+    ],
+    "sniff": [
+      {
+        "text": "Sniff, sniff: Bay rum, boot polish and pine needles from the woods."
+      }
+    ],
+    "profile": {
+      "relation": "Her second husband. Married this spring.",
+      "where": [
+        {
+          "text": "Monday night: at the schoolroom, home before eleven",
+          "source": "AL5"
+        },
+        {
+          "text": "At six on Monday: 'I will not say.'",
+          "source": "AL5"
+        },
+        {
+          "text": "At six on Monday: walking Mrs Raikes home",
+          "source": "MA3"
+        }
+      ],
+      "gain": [
+        {
+          "text": "Will: everything to him",
+          "source": "E24"
+        },
+        {
+          "text": "Her blotter: 'I wish to make an entirely new will'",
+          "source": "E23"
+        }
+      ],
+      "known": [
+        {
+          "text": "Monday, about six: bought strychnine, says the chemist's note",
+          "source": "E01"
+        },
+        {
+          "text": "Owns only patent-leather boots",
+          "source": "E18"
+        },
+        {
+          "text": "His bed was not slept in last night",
+          "source": "E18"
+        },
+        {
+          "text": "Left her coffee on the hall table when the doorbell went",
+          "source": "JC2"
+        },
+        {
+          "text": "Writes in violet ink, in a small sloping hand",
+          "source": "E25"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Where was Alfred at six on Monday?",
+          "raisedBy": [
+            "E01"
+          ],
+          "answeredBy": "MA3"
+        },
+        {
+          "text": "Who was Emily angry with at four?",
+          "raisedBy": [
+            "DO2"
+          ],
+          "answeredBy": "S1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "evie",
+    "name": "Evie",
+    "voice": {
+      "name": "Kore",
+      "style": "A woman in her forties: gruff and blunt, with clipped, telegraphic speech; a low but clearly female voice."
+    },
+    "positions": [
+      {
+        "when": {
+          "flag": "EV1"
+        },
+        "area": "A08"
+      }
+    ],
+    "sniff": [
+      {
+        "text": "Sniff, sniff: Carbolic soap, the hospital smell. Motor-car petrol. Garden earth under the nails."
+      },
+      {
+        "when": {
+          "found": "S4"
+        },
+        "text": "Sniff, sniff: Carbolic soap, petrol, garden earth. And on her glove, bay rum and boot polish."
+      }
+    ],
+    "profile": {
+      "relation": "Her companion. Left Styles after a row.",
+      "where": [
+        {
+          "text": "Left Styles on the sixth",
+          "source": "EH3"
+        }
+      ],
+      "known": [
+        {
+          "text": "Brought Alfred to Styles and vouched for him",
+          "source": "JC3"
+        },
+        {
+          "text": "She and Alfred never speak",
+          "source": "DO9"
+        },
+        {
+          "text": "Made up her father's medicines as a girl",
+          "source": "EH5"
+        },
+        {
+          "text": "Labels her garden beds in square capitals: E.H.",
+          "source": "MA6"
+        },
+        {
+          "text": "Says Emily wrote to her the night before she died",
+          "source": "EH4"
+        },
+        {
+          "text": "Her glove smelled of bay rum and boot polish",
+          "source": "S4"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Why did she leave Styles?",
+          "answeredBy": "EH3"
+        },
+        {
+          "text": "Did Emily write to her?",
+          "raisedBy": [
+            "EH4"
+          ],
+          "answeredBy": "E42"
+        }
+      ]
+    }
+  },
+  {
+    "id": "john",
+    "name": "John",
+    "voice": {
+      "name": "Achird",
+      "style": "Big and good-natured, in hearty public-school English, trying to take charge and failing."
+    },
+    "positions": [
+      {
+        "area": "A01"
+      }
+    ],
+    "sniff": [
+      {
+        "text": "Sniff, sniff: Horse, tobacco and someone else's scent: violets."
+      }
+    ],
+    "profile": {
+      "relation": "Her elder stepson.",
+      "where": [
+        {
+          "text": "When the bell rang: Dorcas woke him",
+          "source": "JC2"
+        }
+      ],
+      "gain": [
+        {
+          "text": "'It'll look as if I had every reason in the world'",
+          "source": "S1"
+        }
+      ],
+      "known": [
+        {
+          "text": "Carried her coffee up from the hall table",
+          "source": "JC2"
+        },
+        {
+          "text": "Had her keys from Bauerstein and gave them to Poirot",
+          "source": "JC1"
+        },
+        {
+          "text": "Read for the Bar: an acquitted man can never be tried again",
+          "source": "JC6"
+        },
+        {
+          "text": "Mary says it was not Alfred that Emily quarrelled with",
+          "source": "S1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mary",
+    "name": "Mary",
+    "voice": {
+      "name": "Erinome",
+      "style": "Proud, reserved and ironic: a low, cool voice with short, dry sentences."
+    },
+    "positions": [
+      {
+        "area": "A08"
+      }
+    ],
+    "sniff": [
+      {
+        "text": "Sniff, sniff: Hay, cows and candle smoke. And faintly, the sweetish, sleepy smell I woke with in the passage."
+      }
+    ],
+    "profile": {
+      "relation": "John's wife.",
+      "where": [
+        {
+          "text": "When Emily fell ill: dressing for the milking in her own room",
+          "source": "MC2"
+        }
+      ],
+      "known": [
+        {
+          "text": "Heard the quarrel from the bench under the window",
+          "source": "S1"
+        },
+        {
+          "text": "Begged Emily to show her a paper before supper",
+          "source": "DO8"
+        },
+        {
+          "text": "Asked the doctor what a sleeping powder would do",
+          "source": "S3"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Where was Mary when Emily fell ill?",
+          "raisedBy": [
+            "MC2"
+          ],
+          "answeredBy": "E41"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lawrence",
+    "name": "Lawrence",
+    "voice": {
+      "name": "Enceladus",
+      "style": "Shy and melancholy, quiet and hesitant, with sudden sharpness."
+    },
+    "positions": [
+      {
+        "area": "A06"
+      }
+    ],
+    "sniff": [
+      {
+        "text": "Sniff, sniff: Ink, old books and a powdery smell of china on his shoe."
+      }
+    ],
+    "profile": {
+      "relation": "Her younger stepson. He reads poetry.",
+      "where": [
+        {
+          "text": "When the alarm went up: took his candle round to wake everyone",
+          "source": "LC2"
+        }
+      ],
+      "known": [
+        {
+          "text": "His candle is pink, a joke present from Cynthia",
+          "source": "LC2"
+        },
+        {
+          "text": "Says the door from Cynthia's room was not bolted",
+          "source": "S2"
+        },
+        {
+          "text": "Trod on the coffee cup and ground it to nothing",
+          "source": "S2"
+        },
+        {
+          "text": "29 June: a parcel from Parkson's came for him while he was away",
+          "source": "E31"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Who broke the coffee cup?",
+          "raisedBy": [
+            "E05"
+          ],
+          "answeredBy": "S2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cynthia",
+    "name": "Cynthia",
+    "voice": {
+      "name": "Leda",
+      "style": "About twenty, lively, cheeky and warm, in emphatic English slang."
+    },
+    "positions": [
+      {
+        "area": "A05"
+      }
+    ],
+    "sniff": [
+      {
+        "text": "Sniff, sniff: Lily-of-the-valley and dispensary carbolic. On her breath, the sweetish, sleepy smell I woke with in the passage."
+      }
+    ],
+    "profile": {
+      "relation": "A family friend. Works at the hospital dispensary.",
+      "where": [
+        {
+          "text": "Monday night: stayed with friends after the entertainment",
+          "source": "CM6"
+        },
+        {
+          "text": "Last night: slept through everything",
+          "source": "CM2"
+        }
+      ],
+      "known": [
+        {
+          "text": "Alfred had suggested she stay with friends, Emily said",
+          "source": "CM6"
+        },
+        {
+          "text": "Made up Emily's sleeping powders in June: 'Just bromide'",
+          "source": "CM4"
+        },
+        {
+          "text": "Her dispensing book vanished early in July, then turned up in the library",
+          "source": "CM5"
+        },
+        {
+          "text": "Her dispensing book is marked at 'Strychnine and bromides'",
+          "source": "E29"
+        },
+        {
+          "text": "Has a beastly headache, and never sleeps heavily",
+          "source": "CM2"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Who made up the sleeping powders?",
+          "raisedBy": [
+            "E13"
+          ],
+          "answeredBy": "CM4"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bauerstein",
+    "name": "Dr Bauerstein",
+    "voice": {
+      "name": "Charon",
+      "style": "A man in his forties, low clipped voice. Measured, exact and a little cold, with precise medical words."
+    },
+    "positions": [
+      {
+        "area": "A06"
+      }
+    ],
+    "sniff": [
+      {
+        "text": "Sniff, sniff: Carbolic, cigars and a clean coat."
+      }
+    ],
+    "profile": {
+      "relation": "Poisons expert, staying in the village.",
+      "known": [
+        {
+          "text": "Locked her rooms and gave John the keys",
+          "source": "intro"
+        },
+        {
+          "text": "The tonic's crystals: some substances 'will not keep company with strychnine'",
+          "source": "DB7"
+        },
+        {
+          "text": "A sleeping drug slows strychnine down, by hours perhaps",
+          "source": "S3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dorcas",
+    "name": "Dorcas",
+    "voice": {
+      "name": "Sulafat",
+      "style": "The old parlourmaid: red-eyed, loyal and fierce, with \"sir\" and \"m'm\"."
+    },
+    "positions": [
+      {
+        "area": "A07"
+      }
+    ],
+    "sniff": [
+      {
+        "text": "Sniff, sniff: Silver polish and lavender. She smells of home."
+      }
+    ],
+    "profile": {
+      "relation": "The parlourmaid.",
+      "known": [
+        {
+          "text": "At five yesterday: Emily had a paper in her hand, trembling",
+          "source": "DO3"
+        },
+        {
+          "text": "Took Emily's three letters to the post before supper",
+          "source": "DO3"
+        },
+        {
+          "text": "Emily poured her own tonic every night at bedtime",
+          "source": "DO5"
+        },
+        {
+          "text": "Five powders in the box the last Saturday in June; two taken since",
+          "source": "DO6"
+        }
+      ],
+      "questions": [
+        {
+          "text": "What happened at five yesterday?",
+          "raisedBy": [
+            "S5",
+            "DO3"
+          ],
+          "answeredBy": "DO3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manning",
+    "name": "Manning",
+    "voice": {
+      "name": "Algenib",
+      "style": "An old country gardener: slow, bent and sharp-eyed, in a gruff village accent."
+    },
+    "positions": [
+      {
+        "area": "A08"
+      }
+    ],
+    "profile": {
+      "relation": "The gardener at Styles.",
+      "known": [
+        {
+          "text": "Five folk saw Alfred on the Abbey Farm road on Monday at six",
+          "source": "MA3"
+        },
+        {
+          "text": "Says the garden labels are Evie's",
+          "source": "MA6"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cook",
+    "name": "The cook",
+    "voice": {
+      "name": "Callirrhoe",
+      "style": "A gossipy, kind village cook, comfortable and chatty, sure that everyone knows."
+    },
+    "positions": [
+      {
+        "area": "A07"
+      }
+    ],
+    "profile": {
+      "relation": "The cook at Styles.",
+      "known": [
+        {
+          "text": "Says 'we all know which man she meant'",
+          "source": "S5"
+        }
+      ]
+    }
+  }
+]

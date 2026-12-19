@@ -1,0 +1,181 @@
+[
+  {
+    "id": "opening",
+    "needs": {
+      "all": []
+    },
+    "lines": [],
+    "setsFlags": [
+      "opening"
+    ],
+    "event": "opening"
+  },
+  {
+    "id": "PO2-PO3",
+    "needs": {
+      "all": [
+        {
+          "found": "JC1"
+        },
+        {
+          "here": "A02"
+        },
+        {
+          "poirot": "A02"
+        }
+      ]
+    },
+    "lines": [
+      "PO2",
+      "PO3"
+    ],
+    "setsFlags": [
+      "PO2",
+      "PO3",
+      "seen:E07:1",
+      "seen:E16:1"
+    ],
+    "adds": [
+      "E15"
+    ],
+    "waits": [
+      "E07"
+    ]
+  },
+  {
+    "id": "EH4-letter",
+    "needs": {
+      "found": "EH4"
+    },
+    "lines": [],
+    "adds": [
+      "E42"
+    ]
+  },
+  {
+    "id": "DB7-shown",
+    "needs": {
+      "shown": {
+        "item": "E14",
+        "to": "bauerstein"
+      }
+    },
+    "lines": [
+      "DB7"
+    ]
+  },
+  {
+    "id": "DB4-shown",
+    "needs": {
+      "any": [
+        {
+          "shown": {
+            "item": "E11",
+            "to": "bauerstein"
+          }
+        },
+        {
+          "shown": {
+            "item": "E34",
+            "to": "bauerstein"
+          }
+        }
+      ]
+    },
+    "lines": [
+      "DB4"
+    ]
+  },
+  {
+    "id": "LC6-shown",
+    "needs": {
+      "any": [
+        {
+          "shown": {
+            "item": "E37",
+            "to": "lawrence"
+          }
+        },
+        {
+          "shown": {
+            "item": "E31",
+            "to": "lawrence"
+          }
+        }
+      ]
+    },
+    "lines": [
+      "LC6"
+    ]
+  },
+  {
+    "id": "EV1",
+    "needs": {
+      "act": 3
+    },
+    "lines": [],
+    "setsFlags": [
+      "EV1"
+    ]
+  },
+  {
+    "id": "EV2",
+    "needs": {
+      "act": 4
+    },
+    "lines": [],
+    "setsFlags": [
+      "EV2"
+    ]
+  },
+  {
+    "id": "PO4",
+    "needs": {
+      "all": [
+        {
+          "flag": "EV2"
+        },
+        {
+          "here": "A02"
+        },
+        {
+          "poirot": "A02"
+        }
+      ]
+    },
+    "lines": [
+      "PO4"
+    ]
+  },
+  {
+    "id": "PO5",
+    "needs": {
+      "any": [
+        {
+          "found": "E17"
+        },
+        {
+          "found": "E23"
+        },
+        {
+          "found": "E24"
+        },
+        {
+          "found": "E25"
+        },
+        {
+          "found": "E29"
+        },
+        {
+          "found": "E33"
+        },
+        {
+          "found": "E42"
+        }
+      ]
+    },
+    "lines": [
+      "PO5"
+    ]
+  }
+]

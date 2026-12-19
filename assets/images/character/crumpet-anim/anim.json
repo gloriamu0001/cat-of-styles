@@ -1,0 +1,104 @@
+{
+  "faces": 1,
+  "states": {
+    "walk": {
+      "file": "images/character/crumpet-anim/walk.png",
+      "frames": 13,
+      "w": 226,
+      "h": 220,
+      "fps": 12,
+      "loop": true,
+      "area": 24550
+    },
+    "crawl": {
+      "file": "images/character/crumpet-anim/crawl.png",
+      "frames": 10,
+      "w": 325,
+      "h": 136,
+      "fps": 12,
+      "loop": true,
+      "area": 24550
+    },
+    "idle": {
+      "file": "images/character/crumpet-anim/idle.png",
+      "frames": 13,
+      "w": 211,
+      "h": 221,
+      "fps": 12,
+      "loop": true,
+      "area": 24550
+    },
+    "sleep": {
+      "file": "images/character/crumpet-anim/sleep.png",
+      "frames": 16,
+      "w": 248,
+      "h": 138,
+      "fps": 12,
+      "loop": true,
+      "area": 24550
+    },
+    "sit": {
+      "file": "images/character/crumpet-anim/sit.png",
+      "frames": 29,
+      "w": 289,
+      "h": 251,
+      "fps": 12,
+      "loop": false,
+      "area": 24550
+    },
+    "meow": {
+      "file": "images/character/crumpet-anim/meow.png",
+      "frames": 14,
+      "w": 209,
+      "h": 213,
+      "fps": 12,
+      "loop": false,
+      "area": 24550
+    },
+    "paw": {
+      "file": "images/character/crumpet-anim/paw.png",
+      "frames": 17,
+      "w": 259,
+      "h": 215,
+      "fps": 12,
+      "loop": false,
+      "area": 24550
+    },
+    "sniff": {
+      "file": "images/character/crumpet-anim/sniff.png",
+      "frames": 20,
+      "w": 274,
+      "h": 206,
+      "fps": 12,
+      "loop": false,
+      "area": 24550
+    },
+    "jump": {
+      "file": "images/character/crumpet-anim/jump.png",
+      "frames": 16,
+      "w": 308,
+      "h": 247,
+      "fps": 12,
+      "loop": false,
+      "area": 24550
+    },
+    "toward": {
+      "file": "images/character/crumpet-anim/toward.png",
+      "frames": 17,
+      "w": 117,
+      "h": 242,
+      "fps": 12,
+      "loop": true,
+      "area": 18354
+    },
+    "away": {
+      "file": "images/character/crumpet-anim/away.png",
+      "frames": 20,
+      "w": 104,
+      "h": 265,
+      "fps": 12,
+      "loop": true,
+      "area": 17188
+    }
+  }
+}

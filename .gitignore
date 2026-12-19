@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Made by the build: the reveal bundle (tools/reveal.ts) and the WebP size marker (tools/webp.ts).
+assets/reveal/
+assets/images/.webp-rules

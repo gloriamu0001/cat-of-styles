@@ -1,0 +1,193 @@
+[
+  {
+    "id": "S1",
+    "area": "A09",
+    "tier": "core",
+    "needs": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "JC1"
+        },
+        {
+          "here": "A09"
+        }
+      ]
+    },
+    "beats": [
+      {
+        "speaker": "mary",
+        "text": "You let them all think it was Alfred she quarrelled with."
+      },
+      {
+        "speaker": "john",
+        "text": "I let them think nothing."
+      },
+      {
+        "speaker": "mary",
+        "text": "I was on the bench under the window, John. I heard every word. \"You have lied to me and deceived me.\" Mrs Raikes, I suppose."
+      },
+      {
+        "speaker": "john",
+        "text": "Mary, it's finished. It was never anything that—"
+      },
+      {
+        "speaker": "mary",
+        "text": "Don't. I don't want to hear it. Just don't lie to that little Belgian as well."
+      },
+      {
+        "speaker": "john",
+        "text": "If it comes out, it'll look as if I had every reason in the world. She was going to tell you herself, you know."
+      },
+      {
+        "speaker": "mary",
+        "text": "She needn't have troubled."
+      }
+    ]
+  },
+  {
+    "id": "S2",
+    "area": "A06",
+    "tier": "core",
+    "needs": {
+      "found": "E05"
+    },
+    "beats": [
+      {
+        "speaker": "lawrence",
+        "text": "Cynthia. The door between your room and hers. When we broke in, it wasn't bolted."
+      },
+      {
+        "speaker": "cynthia",
+        "text": "Of course it was. It's always bolted."
+      },
+      {
+        "speaker": "lawrence",
+        "text": "It wasn't. I saw it. And her coffee cup was lying there in pieces, and all I could think was... So I trod on it. Ground it to nothing."
+      },
+      {
+        "speaker": "cynthia",
+        "text": "You thought I— Lawrence!"
+      },
+      {
+        "speaker": "lawrence",
+        "text": "I didn't think. I couldn't bear to."
+      },
+      {
+        "speaker": "cynthia",
+        "text": "I slept like a log all night. I didn't even hear the bell."
+      },
+      {
+        "speaker": "lawrence",
+        "text": "Then who opened that door?"
+      }
+    ]
+  },
+  {
+    "id": "S3",
+    "area": "A08",
+    "tier": "core",
+    "needs": {
+      "any": [
+        {
+          "found": "E11"
+        },
+        {
+          "found": "E34"
+        }
+      ]
+    },
+    "beats": [
+      {
+        "speaker": "mary",
+        "text": "Doctor. A sleeping powder, an ordinary one. If someone had taken one, with a weak heart, could it—"
+      },
+      {
+        "speaker": "bauerstein",
+        "text": "Kill her? No, madame. She died of strychnine. I saw the convulsions."
+      },
+      {
+        "speaker": "mary",
+        "text": "But it would have done something."
+      },
+      {
+        "speaker": "bauerstein",
+        "text": "It would have made her sleep. If anything, a sleeping drug slows strychnine down. By hours, perhaps. Why do you ask?"
+      },
+      {
+        "speaker": "mary",
+        "text": "No reason. I sleep badly myself. I wondered."
+      },
+      {
+        "speaker": "bauerstein",
+        "text": "You are pale. Go indoors."
+      }
+    ]
+  },
+  {
+    "id": "S4",
+    "label": "Overheard in the garden",
+    "withPoirot": true,
+    "area": "A08",
+    "tier": "core",
+    "needs": {
+      "flag": "EV1"
+    },
+    "beats": [
+      {
+        "speaker": "evie",
+        "text": "You! Get out. Won't stay under the same roof as you."
+      },
+      {
+        "speaker": "alfred",
+        "text": "I only came to say how sorry I am, Evie. Will you not take my hand?"
+      },
+      {
+        "speaker": "evie",
+        "text": "Murderer! Wouldn't trust you with a dog!"
+      },
+      {
+        "text": "A pause. Nobody moves. Then Alfred turns back to the house. Evie stays where she is, pulling at her gloves."
+      },
+      {
+        "text": "She would not take his hand. And yet, when I sniff her glove, it smells of bay rum and boot polish."
+      }
+    ]
+  },
+  {
+    "id": "S5",
+    "area": "A07",
+    "tier": "core",
+    "needs": {
+      "flag": "EV1"
+    },
+    "beats": [
+      {
+        "speaker": "cook",
+        "text": "Writing letters till supper, and her tea going cold. I said to myself, she's ill."
+      },
+      {
+        "speaker": "dorcas",
+        "text": "She wasn't ill. She was upset. Trembling. \"Never trust a man, Dorcas.\""
+      },
+      {
+        "speaker": "cook",
+        "text": "Well, we all know which man she meant."
+      },
+      {
+        "speaker": "dorcas",
+        "text": "Do we? I'm not so sure now. At four she was angry, but right as rain after. It was later, at her desk, she went white."
+      },
+      {
+        "speaker": "cook",
+        "text": "And Evie back today, of all people."
+      },
+      {
+        "speaker": "dorcas",
+        "text": "She'll want the parcel book again, I suppose. She always kept it."
+      }
+    ]
+  }
+]

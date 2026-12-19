@@ -1,0 +1,1081 @@
+[
+  {
+    "id": "E01",
+    "name": "The chemist's note",
+    "area": "A01",
+    "tier": "core",
+    "ability": [
+      "inspect"
+    ],
+    "needs": {
+      "act": 2
+    },
+    "states": [
+      {
+        "text": "A note in a nervous hand, addressed 'To the gentleman looking into Mrs Inglethorp's death.' It reads: 'Sir, I am the assistant at the chemist's in the village. I have been here only a fortnight. On Monday, **about six in the evening**, Mr Inglethorp of the Hall came in and **bought strychnine**, to poison a dog, he said. **He signed the poison book**.\n\n---\n\nI had not spoken with him before, but I knew him by his long black beard, his gold glasses and his long coat. He spoke very deep and gruff. His boots were thick and dusty, like a farmer's. I sold him a small blue bottle, quite full. Sir, it isn't strychnine she died of, is it? A. Mace.'"
+      }
+    ],
+    "related": [
+      "alfred",
+      "evie",
+      "john"
+    ],
+    "document": "print",
+    "docText": "To the gentleman looking into Mrs Inglethorp's death.\nSir, I am the assistant at the chemist's in the village. I have been here only a fortnight. On Monday, about six in the evening, Mr Inglethorp of the Hall came in and bought strychnine, to poison a dog, he said. He signed the poison book.\n\n---\n\nI had not spoken with him before, but I knew him by his long black beard, his gold glasses and his long coat. He spoke very deep and gruff. His boots were thick and dusty, like a farmer's. I sold him a small blue bottle, quite full. Sir, it isn't strychnine she died of, is it? A. Mace.",
+    "facts": [
+      "Monday, about 6 pm",
+      "Strychnine, 'for a dog'",
+      "Signed the poison book"
+    ]
+  },
+  {
+    "id": "E05",
+    "name": "The coffee corner: the stain, the table and the cup",
+    "area": "A02",
+    "tier": "core",
+    "ability": [
+      "sniff",
+      "jump"
+    ],
+    "states": [
+      {
+        "text": "A round dark patch on the plum carpet by the left-hand window. You sniff it: still damp, and it smells of coffee, **a whole cupful of it**. Tiny white splinters of china glitter all through the pile. A little round table stands over the patch. You jump up, and the top tips under you and pitches you onto the carpet, right onto the damp place.\n\n---\n\nBeside the patch, trodden into the pile, is what became of the cup: **white grit and tiny shards**, as if a heel had come down on it and turned. Across the room, where the bedside table went over, lie books, matches, a bunch of keys, and the reading-lamp with its glass chimney **broken in two clean pieces**.",
+        "subtitles": [
+          "Still damp, and coffee. A whole cupful of it, in the carpet.",
+          "Splinters of china glitter all through it. I mind my paws.",
+          "The little table tips under me. Right onto the damp place.",
+          "The cup? White grit and tiny shards. A heel turned on it.",
+          "The lamp fell too. Its glass chimney: two clean pieces."
+        ]
+      }
+    ],
+    "related": [
+      "emily",
+      "alfred",
+      "john",
+      "mary",
+      "lawrence"
+    ],
+    "smells": [
+      "coffee"
+    ],
+    "facts": [
+      "A whole cupful of coffee",
+      "The cup trodden to grit",
+      "Lamp chimney in two pieces"
+    ],
+    "needs": {
+      "found": "JC1"
+    }
+  },
+  {
+    "id": "E07",
+    "name": "The purple despatch-case",
+    "area": "A02",
+    "tier": "core",
+    "ability": [
+      "inspect",
+      "sniff"
+    ],
+    "states": [
+      {
+        "text": "A small purple despatch-case sits **on the writing-table**. A key is in its lock, with **a twist of broken wire** still through its head, as if it had hung on a flimsy ring that gave way. The key is worn bright with use, and there is **a smear of garden earth** on it.",
+        "image": "images/evidence/E07-key.png",
+        "subtitles": [
+          "A key in its lock, with broken wire through its head.",
+          "As if it hung on a flimsy ring that gave way.",
+          "Worn bright with use, and a smear of garden earth."
+        ]
+      },
+      {
+        "when": {
+          "flag": "PO3"
+        },
+        "text": "The purple despatch-case, locked. **Poirot has the key in his pocket**, and a strip of **the doctor's sealing tape** runs across the lock, signed.",
+        "image": "images/evidence/E07-sealed.png",
+        "subtitles": [
+          "Locked. Poirot has the key in his pocket.",
+          "The doctor's sealing tape runs across the lock, signed."
+        ]
+      },
+      {
+        "when": {
+          "flag": "EV2"
+        },
+        "text": "The despatch-case has been forced. **The doctor's seal is cut through**, the catch is bent, and the leather round the lock is gouged, as if by a small knife blade. Inside lie bills and household letters, neatly stacked. **Whatever was taken was small**. You sniff the lock: **bay rum and boot polish**. The passage door is still locked.",
+        "image": "images/evidence/E07-forced.png",
+        "smells": [
+          "bay rum",
+          "boot polish"
+        ],
+        "subtitles": [
+          "Forced! The seal is cut through, and the catch is bent.",
+          "The leather is gouged, as if by a small knife blade.",
+          "Bills and letters, neatly stacked. Whatever was taken was small.",
+          "The lock smells of bay rum and boot polish.",
+          "And the passage door is still locked."
+        ]
+      }
+    ],
+    "related": [
+      "mary",
+      "alfred",
+      "emily"
+    ],
+    "facts": [
+      "On the writing-table"
+    ],
+    "needs": {
+      "found": "JC1"
+    }
+  },
+  {
+    "id": "E08",
+    "name": "The green thread on the bolt",
+    "area": "A02",
+    "tier": "core",
+    "ability": [
+      "jump",
+      "sniff"
+    ],
+    "states": [
+      {
+        "text": "The door to Cynthia's room is bolted on this side. You jump onto the chair beside it. Caught in the bolt is a tiny tuft of dark green fabric. You sniff it: hay, earth and cows.",
+        "subtitles": [
+          "Cynthia's door is bolted on this side.",
+          "In the bolt, a tiny tuft of dark green fabric.",
+          "It smells of hay, earth and cows."
+        ]
+      }
+    ],
+    "related": [
+      "mary",
+      "cynthia"
+    ],
+    "facts": [
+      "Dark green fabric",
+      "Caught in Cynthia's bolt",
+      "Hay, earth and cows"
+    ],
+    "smells": [
+      "hay",
+      "earth",
+      "cows"
+    ],
+    "needs": {
+      "found": "JC1"
+    }
+  },
+  {
+    "id": "E09",
+    "name": "The white candle grease",
+    "area": "A02",
+    "tier": "extra",
+    "ability": [
+      "sniff"
+    ],
+    "states": [
+      {
+        "text": "A big splash of white candle grease on the carpet by the writing-table, still soft enough to dent with a claw. Emily never used candles. She read by her lamp.",
+        "subtitles": [
+          "White candle grease by the writing-table, still soft under my claw.",
+          "Emily never used candles. She read by her lamp."
+        ]
+      }
+    ],
+    "related": [
+      "mary",
+      "lawrence"
+    ],
+    "needs": {
+      "found": "JC1"
+    }
+  },
+  {
+    "id": "E11",
+    "name": "The cocoa tray",
+    "area": "A02",
+    "tier": "core",
+    "ability": [
+      "jump",
+      "sniff"
+    ],
+    "states": [
+      {
+        "text": "On the chest of drawers: a spirit lamp, a small saucepan with a skin of cold cocoa, and **an empty, used cup**. You sniff. **Milk, sugar, rum**, and under them the same sweetish, sleepy smell as the stale sugar in your mouth when you woke on the passage floor. **Nothing in it is bitter**.",
+        "subtitles": [
+          "A skin of cold cocoa, and an empty, used cup.",
+          "Under the milk and rum: the sweetish, sleepy smell I woke with.",
+          "Nothing in it is bitter."
+        ]
+      }
+    ],
+    "related": [
+      "mary",
+      "emily",
+      "dorcas"
+    ],
+    "smells": [
+      "sleepy smell"
+    ],
+    "facts": [
+      "Milk, sugar, rum",
+      "The cup is empty",
+      "Nothing bitter"
+    ],
+    "needs": {
+      "found": "JC1"
+    }
+  },
+  {
+    "id": "E13",
+    "name": "The bromide box",
+    "area": "A02",
+    "tier": "core",
+    "ability": [
+      "paw"
+    ],
+    "states": [
+      {
+        "text": "A drawer of the wash-stand stands ajar. You nose it open further. Inside is a small chemist-style cardboard box, empty. A handwritten label says: '**Bromide powders**. **One at bedtime**, if required. Mrs Inglethorp.' **No chemist's name** is printed on it."
+      }
+    ],
+    "related": [
+      "cynthia",
+      "evie"
+    ],
+    "document": "print",
+    "docText": "Bromide powders. One at bedtime, if required. Mrs Inglethorp.",
+    "facts": [
+      "Bromide powders",
+      "One at bedtime",
+      "No chemist's name"
+    ],
+    "needs": {
+      "found": "JC1"
+    }
+  },
+  {
+    "id": "E14",
+    "name": "The tonic bottle",
+    "area": "A02",
+    "tier": "core",
+    "ability": [
+      "jump",
+      "sniff"
+    ],
+    "states": [
+      {
+        "text": "Behind the water jug stands a large brown medicine bottle, **empty**. The label reads: 'Coot's, Cash Chemists, Tadminster. THE TONIC: **strychnine solution**, gentian, water. Prescribed by Dr Wilkins. Mrs Inglethorp. One dose at bedtime. Extra large bottle: **12 doses**. **Supplied 5th July**.' A few **tiny clear crystals still cling to the bottom**, like frost on a window. You sniff the neck, and your whiskers twitch. **Bitter**. Terribly bitter."
+      }
+    ],
+    "related": [
+      "evie",
+      "emily",
+      "alfred"
+    ],
+    "smells": [
+      "bitter"
+    ],
+    "document": "print",
+    "docText": "Coot's, Cash Chemists, Tadminster. THE TONIC: strychnine solution, gentian, water. Prescribed by Dr Wilkins. Mrs Inglethorp. One dose at bedtime. Extra large bottle: 12 doses. Supplied 5th July.",
+    "facts": [
+      "12 doses",
+      "Supplied 5 July",
+      "Crystals at the bottom"
+    ],
+    "needs": {
+      "found": "JC1"
+    }
+  },
+  {
+    "id": "E15",
+    "name": "Emily's keys",
+    "area": "A02",
+    "tier": "core",
+    "ability": [
+      "inspect"
+    ],
+    "needs": {
+      "found": "PO3"
+    },
+    "states": [
+      {
+        "text": "A bunch of keys among the spilled things. One of them is **the twin of the key** in the despatch-case lock, but **hardly used**: the spare that comes with every such case, carried on her ring and never needed. Poirot holds the two side by side. 'Two keys, mon chat, and both of them at home.\n\n---\n\nShe lost the one she used, and so she took the one she kept. Then how does the lost one come back to its own lock, with the garden still on it? It does not come back alone.'"
+      }
+    ],
+    "related": [
+      "emily",
+      "mary"
+    ],
+    "facts": [
+      "Twin of the case key",
+      "Hardly used"
+    ]
+  },
+  {
+    "id": "E16",
+    "name": "The spill vases",
+    "area": "A02",
+    "tier": "core",
+    "ability": [
+      "jump"
+    ],
+    "states": [
+      {
+        "text": "Paper spills, **rolled from old envelopes** for lighting the lamps, stand in **two vases** among a row of prim ornaments, a little higgledy-piggledy. In this house even an envelope has a use. You nudge a vase. It wobbles and settles.",
+        "subtitles": [
+          "Paper spills in two vases, among prim ornaments, a little higgledy-piggledy.",
+          "In this house even an envelope has a use.",
+          "I nudge a vase. It wobbles and settles."
+        ]
+      },
+      {
+        "when": {
+          "flag": "PO2"
+        },
+        "text": "Paper spills stand in two vases among a row of prim ornaments. Poirot set the whole row **perfectly straight** when he came in. You nudge a vase. Poirot catches it. 'Non, non. Order, mon chat!'"
+      },
+      {
+        "when": {
+          "flag": "EV2"
+        },
+        "text": "**The spill vases are crooked**, out of the perfect row Poirot set them in when he first came in. **Someone has touched them since**.",
+        "subtitles": [
+          "The spill vases are crooked.",
+          "Poirot set them in a perfect row this morning.",
+          "Someone has touched them since."
+        ]
+      }
+    ],
+    "related": [
+      "alfred"
+    ],
+    "facts": [
+      "Two vases of spills",
+      "Rolled from old envelopes"
+    ],
+    "needs": {
+      "all": [
+        {
+          "any": [
+            {
+              "not": {
+                "flag": "PO2"
+              }
+            },
+            {
+              "flag": "EV2"
+            },
+            {
+              "poirot": "A02"
+            }
+          ]
+        },
+        {
+          "found": "JC1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "E17",
+    "name": "The torn letter",
+    "area": "A02",
+    "tier": "core",
+    "ability": [
+      "knock"
+    ],
+    "needs": {
+      "all": [
+        {
+          "flag": "EV2"
+        },
+        {
+          "found": "JC1"
+        },
+        {
+          "poirot": "A02"
+        }
+      ]
+    },
+    "states": [
+      {
+        "text": "You push the nearer vase over the edge. This time Poirot is too slow. Spills scatter across the hearth, and some of them are not plain paper. They are strips of a torn letter, rolled tight.\n\n---\n\nPoirot unrolls the strips and fits them together on the hearthrug. Notepaper in **violet ink, in a small sloping hand**. Every small e is written like a backwards 3. **Two pieces are missing**: the line that began the letter, and a strip torn out of the last sentence. **There is no signature**.\n\n---\n\n'— : You will be anxious at hearing nothing. It is all right, only it will be to-night instead of last night. You understand. There's a good time coming once the old woman is dead and out of the way. No one can possibly bring home the crime to me. That idea of yours about the—'\n\n---\n\nPoirot turns the strips over twice. 'Two pieces gone, mon chat. A man does not tear away the words he is content for us to read. But he could not destroy paper in this house, so he hid what was left. Read it again, and read it slowly.'"
+      }
+    ],
+    "related": [
+      "alfred",
+      "evie",
+      "emily"
+    ],
+    "document": "alfred",
+    "docText": "— : You will be anxious at hearing nothing. It is all right, only it will be to-night instead of last night. You understand. There's a good time coming once the old woman is dead and out of the way. No one can possibly bring home the crime to me. That idea of yours about the—",
+    "facts": [
+      "Violet ink, a sloping hand",
+      "Two pieces missing",
+      "No signature"
+    ]
+  },
+  {
+    "id": "E18",
+    "name": "Alfred's room",
+    "area": "A02",
+    "tier": "core",
+    "ability": [
+      "inspect",
+      "sniff"
+    ],
+    "states": [
+      {
+        "text": "Alfred's bedroom. The bed is smooth and made. **Nobody slept in it last night**. The connecting door is thrown back almost flat against the wall, **its frame splintered**. In the wardrobe stands a row of patent-leather boots, all gleaming. You know these boots. You have sat on every pair. **He owns no other kind** and wears them in all weathers.",
+        "image": "images/room/ALF.png",
+        "subtitles": [
+          "Alfred's bed: smooth and made. Nobody slept in it.",
+          "In his wardrobe, a row of patent-leather boots, all gleaming.",
+          "He owns no other kind and wears them in all weathers."
+        ]
+      }
+    ],
+    "related": [
+      "alfred",
+      "evie"
+    ],
+    "facts": [
+      "Bed not slept in",
+      "Door frame splintered",
+      "Only patent-leather boots"
+    ],
+    "needs": {
+      "found": "JC1"
+    }
+  },
+  {
+    "id": "E20",
+    "name": "Cynthia's bed",
+    "area": "A03",
+    "tier": "extra",
+    "ability": [
+      "sniff"
+    ],
+    "states": [
+      {
+        "text": "The bedclothes are twisted, as if someone was dragged out of a very deep sleep. The pillow has the sweetish, sleepy smell of the stale sugar you woke with in the passage.",
+        "subtitles": [
+          "Twisted bedclothes, as if dragged out of a very deep sleep.",
+          "The pillow has the sweetish, sleepy smell I woke with."
+        ]
+      }
+    ],
+    "related": [
+      "cynthia",
+      "mary"
+    ],
+    "smells": [
+      "sleepy smell"
+    ],
+    "needs": {
+      "any": []
+    }
+  },
+  {
+    "id": "E23",
+    "name": "The blotter",
+    "area": "A04",
+    "tier": "core",
+    "ability": [
+      "jump"
+    ],
+    "states": [
+      {
+        "text": "Emily's blotting pad is covered in backwards writing. You jump onto the desk and look at it **in the mirror** on the wall. Three lines come clear. '...my dear Mr W... call tomorrow morning without fail... **I wish to make an entirely new will**...' And lower down, in the same large, wide-spaced hand: '...cannot be left as it stands one day longer...'"
+      }
+    ],
+    "related": [
+      "emily",
+      "alfred",
+      "john"
+    ],
+    "document": "emily",
+    "docText": "...my dear Mr W... call tomorrow morning without fail... I wish to make an entirely new will...\n...cannot be left as it stands one day longer...",
+    "facts": [
+      "Read in the mirror",
+      "'An entirely new will'"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "E24",
+    "name": "Emily's desk and the spring will",
+    "area": "A04",
+    "tier": "core",
+    "ability": [
+      "poirot"
+    ],
+    "needs": {
+      "found": "E15"
+    },
+    "states": [
+      {
+        "text": "Poirot opens Emily's desk with one of her keys. **Her stamp box is empty**. In a pigeonhole lies a will on a printed form, in her large, wide-spaced hand, witnessed by two maids: 'I, Emily Agnes Inglethorp, wife of Alfred Inglethorp, **leave everything of which I die possessed to my husband**. **20th April 1917**.'\n\n---\n\nPoirot reads it twice. 'Everything, mon chat. Not a shilling anywhere else, and it is three months old.'"
+      }
+    ],
+    "related": [
+      "alfred",
+      "john",
+      "emily"
+    ],
+    "document": "emily",
+    "docText": "I, Emily Agnes Inglethorp, wife of Alfred Inglethorp, leave everything of which I die possessed to my husband. 20th April 1917.",
+    "facts": [
+      "20 April 1917",
+      "Everything to her husband",
+      "Stamp box empty"
+    ]
+  },
+  {
+    "id": "E25",
+    "name": "Alfred's roll-top desk",
+    "area": "A04",
+    "tier": "core",
+    "ability": [
+      "poirot"
+    ],
+    "needs": {
+      "found": "E15"
+    },
+    "states": [
+      {
+        "text": "The roll-top desk is locked, but Poirot tries Emily's keys, and one turns the lock at a pinch. Inside, everything is filed with neat precision: estate accounts and letters, all in **violet ink, in a small sloping hand**. **Every small e is written like a backwards 3**. **There are no stamps anywhere**.",
+        "subtitles": [
+          "Poirot tries Emily's keys, and one turns the lock, at a pinch.",
+          "Inside, everything in violet ink, in a small sloping hand.",
+          "Every small e is written like a backwards 3.",
+          "And no stamps anywhere."
+        ]
+      }
+    ],
+    "related": [
+      "alfred",
+      "emily"
+    ],
+    "facts": [
+      "Violet ink, a sloping hand",
+      "Every e like a backwards 3",
+      "No stamps anywhere"
+    ]
+  },
+  {
+    "id": "E26",
+    "name": "The coffee cups",
+    "area": "A05",
+    "tier": "extra",
+    "ability": [
+      "jump",
+      "lick"
+    ],
+    "states": [
+      {
+        "text": "Four used coffee cups: one half-drunk on the mantelpiece, two on a table by the open window, one on the tray. You lick the rim of each. Sugar. Sugar. Sugar. Sugar. Poirot counts on his fingers. 'Four here. Madame's own cup lies broken upstairs. Five.'"
+      }
+    ],
+    "related": [
+      "mary",
+      "cynthia",
+      "lawrence",
+      "john",
+      "bauerstein"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "E27",
+    "name": "The cup in the brass vase",
+    "area": "A06",
+    "tier": "extra",
+    "ability": [
+      "sniff",
+      "knock"
+    ],
+    "states": [
+      {
+        "text": "You smell coffee where no coffee should be. It comes from the big brass vase by the fireplace. You climb onto its rim and tip it with your weight. Out rolls a coffee cup and saucer, the dregs dried brown. You lick the rim: no sugar at all. The dregs have the sweetish, sleepy smell of the stale sugar you woke with in the passage.",
+        "subtitles": [
+          "Coffee, where no coffee should be: in the big brass vase.",
+          "I tip it over. Out rolls a coffee cup and saucer.",
+          "I lick the rim: no sugar at all.",
+          "The dregs have the sweetish, sleepy smell I woke with."
+        ]
+      }
+    ],
+    "related": [
+      "cynthia",
+      "mary"
+    ],
+    "smells": [
+      "coffee",
+      "sleepy smell"
+    ],
+    "needs": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "E05"
+        }
+      ]
+    }
+  },
+  {
+    "id": "E28",
+    "name": "The poisons book",
+    "area": "A06",
+    "tier": "core",
+    "ability": [
+      "knock"
+    ],
+    "states": [
+      {
+        "text": "You knock a heavy book off a low shelf: 'A Manual of Poisons'. It falls open at a well-thumbed page. 'STRYCHNINE. Intensely bitter: the taste can be detected at **one part in seventy thousand**. Coffee, itself bitter, may disguise it. Milk drinks such as cocoa cannot. Taken by mouth, **it acts within one to two hours**: violent convulsions, the body arched like a bow.\n\n---\n\nA heavy meal may delay it a little. A narcotic (a sleeping drug) taken at the same time **may delay it by several hours**. In small doses strychnine is a common tonic. It does not build up in the body to cause a sudden death; long use brings slow, lasting symptoms instead. Not to be confused with arsenic, the poison in fly papers.'"
+      }
+    ],
+    "related": [
+      "emily",
+      "alfred",
+      "evie",
+      "john",
+      "mary",
+      "lawrence",
+      "cynthia",
+      "bauerstein",
+      "dorcas",
+      "manning",
+      "cook",
+      "poirot"
+    ],
+    "document": "print",
+    "docText": "STRYCHNINE. Intensely bitter: the taste can be detected at one part in seventy thousand. Coffee, itself bitter, may disguise it. Milk drinks such as cocoa cannot. Taken by mouth, it acts within one to two hours: violent convulsions, the body arched like a bow.\n\n---\n\nA heavy meal may delay it a little. A narcotic (a sleeping drug) taken at the same time may delay it by several hours. In small doses strychnine is a common tonic. It does not build up in the body to cause a sudden death; long use brings slow, lasting symptoms instead. Not to be confused with arsenic, the poison in fly papers.",
+    "facts": [
+      "Bitter at 1 in 70,000",
+      "Acts in 1 to 2 hours",
+      "A sleeping drug delays it"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "E29",
+    "name": "Cynthia's dispensing book",
+    "area": "A06",
+    "tier": "core",
+    "ability": [
+      "jump"
+    ],
+    "states": [
+      {
+        "text": "On a high shelf, a thick textbook: 'Dispensing for Nurses and Students', with 'C. Murdoch' inside the cover. A garden label sticks out as a bookmark. It reads, in square capital letters: 'LARKSPUR. Sown 1st July. **E.H.**' The marked page says: 'INCOMPATIBLES. **Strychnine and bromides**.\n\n---\n\nIf a bromide is added to a mixture containing strychnine, within a few hours most of the strychnine falls out of the liquid as clear crystals and **sinks to the bottom**. For example: strychnine 1 grain, potassium bromide 6 drams, water to 8 ounces.\n\n---\n\nA lady in England lost her life by taking such a mixture: the crystals collected at the bottom, and in taking the last dose she swallowed nearly all of the poison.' The paragraph is underlined in pencil."
+      }
+    ],
+    "related": [
+      "evie",
+      "cynthia"
+    ],
+    "document": "evie",
+    "docText": "LARKSPUR. Sown 1st July. E.H.",
+    "facts": [
+      "Strychnine and bromides",
+      "Crystals sink to the bottom",
+      "Bookmark: 'E.H.'"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "E30",
+    "name": "The bell wire",
+    "area": "A07",
+    "tier": "core",
+    "ability": [
+      "paw",
+      "sniff"
+    ],
+    "states": [
+      {
+        "text": "On the bell board, 'Mrs Inglethorp's Bedroom' has a shiny new wire. The dresser drawer stands ajar. You paw it open further. Inside lies a short length of old bell wire with a tag: 'Bedroom bell, right wing. **Found broken Mon. 16th**. **Renewed Tues. 17th**, a.m. The bell-hanger.\n\n---\n\nMouse, most likely.' The end is **cut clean and slanting**, as if by a sharp blade. You sniff it. No mouse. There has not been a mouse at Styles since you came."
+      }
+    ],
+    "related": [
+      "alfred",
+      "emily",
+      "dorcas"
+    ],
+    "document": "print",
+    "docText": "Bedroom bell, right wing. Found broken Mon. 16th. Renewed Tues. 17th, a.m. The bell-hanger.\nMouse, most likely.",
+    "facts": [
+      "Broken Mon. 16th",
+      "Renewed Tues. 17th",
+      "Cut clean, no mouse"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "E31",
+    "name": "The parcel book",
+    "area": "A07",
+    "tier": "core",
+    "ability": [
+      "jump",
+      "paw"
+    ],
+    "states": [
+      {
+        "text": "A battered book by the back door, where deliveries are signed for. You paw it open. Two entries catch your eye. '**29 June. Parkson's, London**. Parcel for Mr L. Cavendish (away). Taken in: E.H.' And: '5 July. Coot's, Tadminster. **1 large bottle**, Mrs Inglethorp. Taken in and carried up: E.H.' Almost every entry **until 6 July is initialled E.H.** After that, the initials change."
+      }
+    ],
+    "related": [
+      "evie",
+      "lawrence"
+    ],
+    "document": "print",
+    "docText": "29 June. Parkson's, London. Parcel for Mr L. Cavendish (away). Taken in: E.H.\n5 July. Coot's, Tadminster. 1 large bottle, Mrs Inglethorp. Taken in and carried up: E.H.",
+    "facts": [
+      "29 June: Parkson's, London",
+      "5 July: the large bottle",
+      "E.H. until 6 July"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "E32",
+    "name": "The begonia bed and the bench",
+    "area": "A08",
+    "tier": "core",
+    "ability": [
+      "inspect"
+    ],
+    "states": [
+      {
+        "text": "The begonias are newly planted in a crescent and diamonds. Beside the open French window stands a bench, and on it lies a novel, face down, with 'Mary Cavendish' on the flyleaf. From here you can hear every sound in the boudoir. In the soft earth below the bench is a small bright dent, the size of a key, and a scrap of thin wire.",
+        "subtitles": [
+          "On the bench, a novel: 'Mary' on the flyleaf.",
+          "From here I hear every sound in the boudoir.",
+          "Below the bench, a small bright dent, the size of a key.",
+          "And a scrap of thin wire."
+        ]
+      }
+    ],
+    "related": [
+      "mary",
+      "john",
+      "emily"
+    ],
+    "facts": [
+      "Mary's novel on the bench",
+      "Hears the boudoir",
+      "A key-sized dent, a wire"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "E33",
+    "name": "The potting-shed labels",
+    "area": "A08",
+    "tier": "extra",
+    "ability": [
+      "squeeze"
+    ],
+    "states": [
+      {
+        "text": "You slip through the gap under the potting-shed door. On the shelf, trays of seedlings, each labelled in the same square capital letters: 'SWEET PEAS. E.H.' 'LARKSPUR. E.H.' A bundle of blank labels and a pencil lie beside them."
+      }
+    ],
+    "related": [
+      "evie"
+    ],
+    "document": "evie",
+    "docText": "SWEET PEAS. E.H.\nLARKSPUR. E.H.",
+    "needs": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "MA6"
+        }
+      ]
+    }
+  },
+  {
+    "id": "E34",
+    "name": "The cocoa table grains",
+    "area": "A09",
+    "tier": "extra",
+    "ability": [
+      "sniff",
+      "lick"
+    ],
+    "states": [
+      {
+        "text": "The little table by the swing door, where the cocoa tray waits every evening. In the crack between the boards lie a few white grains, coarse like kitchen salt. You lick one. Not salt. Sweetish, and numbing on the tongue. The world goes soft at the edges, just as it did last night, before you fell asleep right here.",
+        "subtitles": [
+          "Where the cocoa tray waits: white grains, coarse like kitchen salt.",
+          "I lick one. Not salt. Sweetish, and numbing.",
+          "Just like last night, before I fell asleep right here."
+        ]
+      }
+    ],
+    "related": [
+      "mary",
+      "dorcas"
+    ],
+    "needs": {
+      "found": "E11"
+    }
+  },
+  {
+    "id": "E35",
+    "name": "The dressing-up chest",
+    "area": "A09",
+    "tier": "core",
+    "ability": [
+      "squeeze"
+    ],
+    "states": [
+      {
+        "text": "The old dressing-up chest. You squeeze under the lid. Fancy dresses, **a red wig**, green stuff in several shades, and **a beard knitted from black wool** for some old charade. Nothing else.",
+        "image": "images/evidence/E35-before.png",
+        "subtitles": [
+          "Fancy dresses, a red wig, a beard knitted from black wool.",
+          "Nothing else."
+        ]
+      },
+      {
+        "when": {
+          "flag": "EV1"
+        },
+        "text": "The old dressing-up chest: fancy dresses, a red wig, the knitted wool beard. And at the very bottom, under everything, something new: **a false black beard**, **trimmed to the exact shape of Alfred's**. A few snipped hairs lie loose beside it. It smells of **spirit gum and motor-car petrol**.",
+        "image": "images/evidence/E35-after.png",
+        "smells": [
+          "spirit gum",
+          "motor-car petrol"
+        ],
+        "setsFlags": [
+          "E35:planted"
+        ],
+        "subtitles": [
+          "At the very bottom, something new: a false black beard.",
+          "Trimmed to the exact shape of Alfred's.",
+          "A few snipped hairs lie loose beside it.",
+          "It smells of spirit gum and motor-car petrol."
+        ]
+      }
+    ],
+    "related": [
+      "evie",
+      "alfred",
+      "lawrence"
+    ],
+    "facts": [
+      "Fancy dresses, a red wig",
+      "A knitted wool beard"
+    ],
+    "needs": {
+      "all": []
+    }
+  },
+  {
+    "id": "E36",
+    "name": "John's winter drawer",
+    "area": "A10",
+    "tier": "core",
+    "ability": [
+      "squeeze"
+    ],
+    "states": [
+      {
+        "text": "John's bottom drawer, your own bed, open its usual crack. You squeeze in. Heavy **winter underclothes**, packed away for the summer. **Nobody opens this drawer in July**. It is warm and woolly, and there is nothing else in it.",
+        "image": "images/evidence/E36-before.png",
+        "subtitles": [
+          "My drawer. Nothing in it but wool. There never is."
+        ]
+      },
+      {
+        "when": {
+          "flag": "EV1"
+        },
+        "text": "John's bottom drawer of winter underclothes. Under the top layer of wool lies something hard: **a tiny blue glass bottle, full of white crystals**, labelled 'Strychnine Hydro-chloride. POISON', and a pair of **gold-rimmed pince-nez**. You sniff them. **Carbolic soap**, the hospital smell. And motor-car petrol.",
+        "image": "images/evidence/E36-after.png",
+        "smells": [
+          "carbolic soap",
+          "motor-car petrol"
+        ],
+        "setsFlags": [
+          "E36:planted"
+        ]
+      }
+    ],
+    "related": [
+      "evie",
+      "john"
+    ],
+    "facts": [
+      "Winter underclothes",
+      "Nobody opens it in July"
+    ],
+    "needs": {
+      "all": []
+    }
+  },
+  {
+    "id": "E37",
+    "name": "The Parkson's paper",
+    "area": "A10",
+    "tier": "extra",
+    "ability": [
+      "jump"
+    ],
+    "states": [
+      {
+        "text": "You jump to the top of John's wardrobe. Thick dust, and a folded sheet of brown paper. A printed label: 'Parkson's, Theatrical Costumiers, London.' It is addressed to '—. Cavendish, Esq., Styles Court, Essex.' The first letter is smudged. It might be an L, or a T. It is certainly not a J. Dust lies thick on the paper too. It has been here for weeks."
+      }
+    ],
+    "related": [
+      "evie",
+      "lawrence",
+      "john"
+    ],
+    "document": "print",
+    "docText": "Parkson's, Theatrical Costumiers, London.\n—. Cavendish, Esq., Styles Court, Essex.",
+    "needs": {
+      "found": "E31"
+    }
+  },
+  {
+    "id": "E38",
+    "name": "The anonymous note",
+    "area": "A10",
+    "tier": "extra",
+    "ability": [
+      "paw"
+    ],
+    "states": [
+      {
+        "text": "A crumpled note in John's jacket pocket, in block capitals: 'BE AT MARSTON'S SPINNEY AT SIX ON MONDAY, OR YOUR WIFE HEARS ALL ABOUT ABBEY FARM.' There is no signature."
+      }
+    ],
+    "related": [
+      "john",
+      "evie",
+      "mary"
+    ],
+    "document": "print",
+    "docText": "BE AT MARSTON'S SPINNEY AT SIX ON MONDAY, OR YOUR WIFE HEARS ALL ABOUT ABBEY FARM.",
+    "needs": {
+      "found": "MA3"
+    }
+  },
+  {
+    "id": "E39",
+    "name": "Mary's land kit",
+    "area": "A10",
+    "tier": "extra",
+    "ability": [
+      "sniff"
+    ],
+    "states": [
+      {
+        "text": "Mary's land-work kit is thrown over a chair: smock, breeches, boots, and a green armlet with a fresh tear, a small piece missing. It smells of hay, earth and cows.",
+        "subtitles": [
+          "Mary's land kit: smock, breeches, boots, and a green armlet.",
+          "The armlet has a fresh tear, a small piece missing.",
+          "It smells of hay, earth and cows."
+        ]
+      }
+    ],
+    "related": [
+      "mary"
+    ],
+    "smells": [
+      "hay",
+      "earth",
+      "cows"
+    ],
+    "needs": {
+      "found": "E08"
+    }
+  },
+  {
+    "id": "E41",
+    "name": "Mary's powder papers",
+    "area": "A10",
+    "tier": "core",
+    "ability": [
+      "paw",
+      "sniff"
+    ],
+    "states": [
+      {
+        "text": "Something rustles in the smock pocket. You fish out three folded chemist's papers: 'Sleeping powder (narcotic). One at night for sleeplessness. Mrs Cavendish. Not more than one.' One paper is still full. Two are empty. You sniff an empty one: the sweetish, sleepy smell of the stale sugar you woke with in the passage."
+      }
+    ],
+    "related": [
+      "mary",
+      "cynthia",
+      "emily"
+    ],
+    "facts": [
+      "Sleeping powder",
+      "One full, two empty",
+      "Not more than one"
+    ],
+    "smells": [
+      "sleepy smell"
+    ],
+    "document": "print",
+    "docText": "Sleeping powder (narcotic). One at night for sleeplessness. Mrs Cavendish. Not more than one.",
+    "needs": {
+      "found": "E08"
+    }
+  },
+  {
+    "id": "E42",
+    "name": "Emily's letter to Evie",
+    "area": "A08",
+    "tier": "core",
+    "ability": [
+      "poirot"
+    ],
+    "needs": {
+      "found": "EH4"
+    },
+    "states": [
+      {
+        "text": "A short letter in Emily's large handwriting, with wide gaps between the words. '**July 17th**. My dear Evelyn, Can we not bury the hatchet? I have found it hard to forgive the things you said against my dear husband, but I am an old woman and very fond of you.\n\n---\n\nYours affectionately, Emily Inglethorp.' In the date, **a '1' has been squeezed in before the '7'**, in **slightly darker ink**, crowding it. Everywhere else her words and figures stand far apart."
+      }
+    ],
+    "related": [
+      "evie",
+      "emily",
+      "alfred"
+    ],
+    "document": "emily",
+    "docText": "July 17th. My dear Evelyn, Can we not bury the hatchet? I have found it hard to forgive the things you said against my dear husband, but I am an old woman and very fond of you.\n\n---\n\nYours affectionately, Emily Inglethorp.",
+    "facts": [
+      "Dated 'July 17th'",
+      "A '1' squeezed in"
+    ]
+  }
+]

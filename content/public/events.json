@@ -1,0 +1,54 @@
+{
+  "EV1": {
+    "title": "A motor on the drive",
+    "image": "images/event/EV1.png",
+    "steps": [
+      {
+        "text": "A motor on the drive, a door, a loud voice in the hall.",
+        "sound": "sounds/EV1-1.mp3"
+      },
+      {
+        "text": "A lid thumping in the passage.",
+        "sound": "sounds/EV1-2.mp3"
+      },
+      {
+        "text": "A drawer pushed shut. Your ears turn.",
+        "sound": "sounds/EV1-3.mp3"
+      }
+    ]
+  },
+  "EV2": {
+    "title": "The boots under the bed",
+    "image": "images/event/EV2.png",
+    "area": "A02",
+    "call": {
+      "text": "A board creaks overhead.",
+      "prompt": "Someone is upstairs.",
+      "button": "Go up",
+      "sound": "sounds/EV2-creak.mp3",
+      "done": {
+        "found": "PO4"
+      }
+    },
+    "steps": [
+      {
+        "text": "You go up and squeeze under Emily's door. A key turns in the passage lock behind you.",
+        "sound": "sounds/EV2-1.mp3"
+      },
+      {
+        "text": "You slip under the bed. All you can see is a pair of patent-leather boots, gleaming even in the dust."
+      },
+      {
+        "text": "A knife on leather. A catch giving way. Paper torn into strips, one by one. A smell of bay rum.",
+        "sound": "sounds/EV2-3.mp3"
+      },
+      {
+        "text": "The boots cross to the mantelpiece. A small chink of china. Then the boots go out, and the lock turns again.",
+        "sound": "sounds/EV2-4.mp3"
+      },
+      {
+        "text": "You come out. The vases are crooked, out of the row Poirot set straight."
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "A01",
+    "name": "Hall, stairs and gallery",
+    "tag": "Hall",
+    "text": "A big hall with a hall table and post tray, a coat stand, a telephone alcove and a grandfather clock. Emily's portrait hangs over the fireplace. Broad stairs fork halfway up to the left and right wings, joined by a gallery. Doors lead to the drawing-room, the boudoir, the library, the kitchen passage and the front garden. One more door, closed, stands in the right wall.",
+    "subtitle": "My hall. A clock, a post tray, and her portrait, watching me.",
+    "connects": [
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09"
+    ]
+  },
+  {
+    "id": "A02",
+    "name": "Emily's bedroom, with Alfred's room",
+    "tag": "Emily's room",
+    "text": "A large, old-fashioned bedroom in the right wing. Morning light comes through two windows. The bedside table lies on its side where it fell, and its things are scattered over the carpet. Three doors: one to the passage, one to Alfred's room, now splintered from the break-in, and one to Cynthia's room, in the far wall. The passage door faces Alfred's door.",
+    "subtitle": "The bedside table lies on its side where it fell.",
+    "connects": [
+      "A01"
+    ],
+    "poirotNeeds": {
+      "found": "JC1"
+    },
+    "needs": {
+      "found": "JC1"
+    }
+  },
+  {
+    "id": "A03",
+    "name": "Cynthia's room",
+    "tag": "Cynthia's room",
+    "shutTag": "Cynthia's room, bolted",
+    "text": "A small, pretty room next to Emily's: a girl's things, hospital textbooks on a shelf, a dressing-gown over a chair. The connecting door to Emily's room is in the far wall.",
+    "subtitle": "Cynthia's room. I prefer her chair to her textbooks.",
+    "connects": [
+      "A01"
+    ],
+    "needs": {
+      "any": []
+    }
+  },
+  {
+    "id": "A04",
+    "name": "Boudoir",
+    "tag": "Boudoir",
+    "text": "Emily's sitting room and office. A tall French window stands open onto the garden. Emily's big desk, a blotting pad on it and a mirror on the wall behind. In the corner, Alfred's smaller roll-top desk, shut and locked. A waste-paper basket. Crumbs of brown earth on the carpet, between the window and the desk.",
+    "subtitle": "Brown earth on my carpet, between the window and the desk.",
+    "connects": [
+      "A01",
+      "A08"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "A05",
+    "name": "Drawing-room",
+    "tag": "Drawing-room",
+    "text": "A long, cool room with a window open onto the lawn. Nobody has cleared last night's coffee. The doctor said to touch nothing.",
+    "subtitle": "Nobody has cleared last night's coffee. I may have to help.",
+    "connects": [
+      "A01",
+      "A08"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "A06",
+    "name": "Library",
+    "tag": "Library",
+    "text": "Shelves to the ceiling, a globe, a big brass vase by the fireplace, and the smell of old paper.",
+    "subtitle": "Shelves to the ceiling, a big brass vase. I climb everything.",
+    "connects": [
+      "A01"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "A07",
+    "name": "Kitchen and servants' hall",
+    "tag": "Kitchen",
+    "text": "The servants' world: a scrubbed table, a gas stove with too little room on it, and a row of bells on the wall, each with a room's name. Dorcas is polishing silver she has already polished.",
+    "subtitle": "Bells on the wall, each with a room's name. I know them.",
+    "connects": [
+      "A01",
+      "A08",
+      "A09"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "A08",
+    "name": "Garden",
+    "tag": "Garden",
+    "text": "The south lawn blazes under a great sycamore. Begonia beds curve below the boudoir's open French window, with a bench beside it. Flower beds run along the front of the house. Beyond are the tennis court and a potting shed against the kitchen-garden wall.",
+    "subtitle": "Begonias under the open French window. And my bench, of course.",
+    "connects": [
+      "A01",
+      "A04",
+      "A05",
+      "A07"
+    ],
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "A09",
+    "name": "Left-wing passage",
+    "tag": "Left wing",
+    "text": "The family's passage: doors to John and Mary's rooms and to Lawrence's, a swing door to the servants' stairs with a little table beside it, and a big brass-studded chest under the window. This is where you woke this morning.",
+    "subtitle": "I woke here, by the little table at the swing door.",
+    "connects": [
+      "A01",
+      "A07",
+      "A10"
+    ]
+  },
+  {
+    "id": "A10",
+    "name": "Cavendish rooms",
+    "tag": "Cavendishes",
+    "text": "John's and Mary's rooms, joined by a dressing-room. His side: riding things, a big chest of drawers whose bottom drawer is your own bed, a tall wardrobe, a jacket on a chair. Her side: land-work smock and breeches over a chair, a candlestick, a sewing basket.",
+    "subtitle": "His side holds my bed; hers, a land-work smock and a candlestick.",
+    "connects": [
+      "A09"
+    ]
+  }
+]

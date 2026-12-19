@@ -1,0 +1,1145 @@
+{
+  "film": [
+    {
+      "kind": "cat",
+      "text": "Styles Court, Essex, July 1917.",
+      "image": "images/film/house-night.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "I am Crumpet, the cat, and this is my house.",
+      "image": "images/film/house-night.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "Before dawn, something terrible happened.",
+      "image": "images/character/crumpet.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "You and I shall find out who, how and why.",
+      "image": "images/character/crumpet.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "Emily, the mistress. Her house, her money, my saucer.",
+      "image": "images/portrait/emily.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "Alfred, her much younger husband since spring.",
+      "image": "images/portrait/alfred.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "His room is next to hers.",
+      "image": "images/portrait/alfred.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "John, her elder stepson; Styles goes to him.",
+      "image": "images/portrait/john.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "My bed: the bottom drawer of his chest.",
+      "image": "images/portrait/john.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "I slept like a stone. Here is what the household says.",
+      "image": "images/film/house-night.png",
+      "motion": "push"
+    },
+    {
+      "kind": "title",
+      "text": "Styles Court, Essex. Wednesday, 18 July 1917.",
+      "image": "images/film/house-night.png",
+      "motion": "push",
+      "seconds": 3
+    },
+    {
+      "kind": "title",
+      "text": "Half past four in the morning.",
+      "image": "images/film/house-night.png",
+      "motion": "push",
+      "seconds": 2
+    },
+    {
+      "kind": "speech",
+      "id": "OP2",
+      "speaker": "dorcas",
+      "text": "The mistress's bell, sir! Her doors are bolted!",
+      "image": "images/film/passage-door.png",
+      "motion": "shake",
+      "seconds": 4
+    },
+    {
+      "kind": "cat",
+      "text": "Dorcas, the parlourmaid, calling John. Alfred's room is next door.",
+      "image": "images/film/doorway.png",
+      "motion": "push"
+    },
+    {
+      "kind": "speech",
+      "id": "OP3",
+      "speaker": "john",
+      "text": "Through Alfred's room. Break it in!",
+      "image": "images/film/break-in-last.png",
+      "motion": "shake",
+      "seconds": 4
+    },
+    {
+      "kind": "cat",
+      "text": "Inside, she lay in terrible convulsions.",
+      "image": "images/film/bedside-table.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "Just after five o'clock, she cried out.",
+      "image": "images/film/bedside-table.png",
+      "motion": "push"
+    },
+    {
+      "kind": "speech",
+      "id": "OP4",
+      "speaker": "emily",
+      "text": "Alfred... Alfred...",
+      "image": "images/film/bedside-table.png",
+      "motion": "push",
+      "seconds": 4
+    },
+    {
+      "kind": "cat",
+      "text": "And then she died.",
+      "image": "images/film/hall-clock.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "Bossy, generous, and she never once forgot my saucer.",
+      "image": "images/film/hall-clock.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "Dr Bauerstein, a poisons expert from the village, was there. Too late.",
+      "image": "images/film/doctor-bag.png",
+      "motion": "push"
+    },
+    {
+      "kind": "speech",
+      "id": "OP6a",
+      "speaker": "john",
+      "text": "You know poisons, Bauerstein. What was it?",
+      "image": "images/film/doctor-bag.png",
+      "motion": "push",
+      "seconds": 3
+    },
+    {
+      "kind": "speech",
+      "id": "OP6b",
+      "speaker": "bauerstein",
+      "text": "She is dead, Mr Cavendish. Convulsions like those mean strychnine, without any doubt.",
+      "image": "images/film/doctor-bag.png",
+      "motion": "push",
+      "seconds": 6
+    },
+    {
+      "kind": "speech",
+      "id": "OP7",
+      "speaker": "bauerstein",
+      "text": "I have locked her rooms and sealed her despatch-case for the coroner. Here are the keys.",
+      "image": "images/film/keys.png",
+      "motion": "push",
+      "seconds": 8
+    },
+    {
+      "kind": "cat",
+      "text": "John got the keys. A despatch-case is a box for papers.",
+      "image": "images/film/keys.png",
+      "motion": "push"
+    },
+    {
+      "kind": "speech",
+      "id": "OP8a",
+      "speaker": "john",
+      "text": "And where is her husband?",
+      "image": "images/film/empty-bed.png",
+      "motion": "push",
+      "seconds": 2
+    },
+    {
+      "kind": "speech",
+      "id": "OP8b",
+      "speaker": "dorcas",
+      "text": "Alfred's not come home, sir.",
+      "image": "images/film/empty-bed.png",
+      "motion": "push",
+      "seconds": 3
+    },
+    {
+      "kind": "speech",
+      "id": "OP8c",
+      "speaker": "john",
+      "text": "His bed's not been slept in.",
+      "image": "images/film/empty-bed.png",
+      "motion": "push",
+      "seconds": 3
+    }
+  ],
+  "tree": [
+    {
+      "kind": "cat",
+      "text": "The rest: John's wife Mary, his brother Lawrence, and Cynthia."
+    },
+    {
+      "kind": "cat",
+      "text": "And Evie, the companion, who left after a row.",
+      "wait": true
+    }
+  ],
+  "wake": [
+    {
+      "kind": "title",
+      "text": "Later that morning.",
+      "image": "images/room/A09.png",
+      "seconds": 2
+    },
+    {
+      "kind": "cat",
+      "text": "I woke here, flat on the open floor. I never do that.",
+      "image": "images/room/A09.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "And my mouth tastes of stale sugar.",
+      "image": "images/room/A09.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "Somewhere in that heavy sleep, a candle passed me.",
+      "motion": "glow"
+    },
+    {
+      "kind": "cat",
+      "text": "I smelled hay and cows.",
+      "motion": "glow"
+    },
+    {
+      "kind": "cat",
+      "text": "Downstairs, voices. Alfred is home again.",
+      "image": "images/room/A09.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "The police have sent a detective. He has just arrived.",
+      "image": "images/room/A10.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "Nobody has fed me.",
+      "image": "images/room/A10.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "text": "When the house is wrong, I go to my bed.",
+      "image": "images/room/A10.png",
+      "motion": "push"
+    }
+  ],
+  "intro:film": [
+    {
+      "kind": "title",
+      "id": "intro/intro-0a",
+      "text": "Styles Court, Essex. July 1917, the third summer of the war.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        960,
+        540,
+        1
+      ],
+      "seconds": 4
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1a",
+      "text": "That's me, the orange cat on the steps. I am Crumpet, this is my house.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        960,
+        455,
+        6
+      ],
+      "label": {
+        "text": "Crumpet",
+        "x": 960,
+        "y": 456
+      }
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1b-1",
+      "text": "Well, not technically my house. Emily Inglethorp, the mistress of Styles. Her late husband, Mr Cavendish, left her the house for her lifetime, and most of his money too.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        936,
+        452,
+        5.5
+      ],
+      "label": {
+        "text": "Emily",
+        "x": 935,
+        "y": 444
+      }
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1b-2",
+      "text": "Her house, her rules, my saucer.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        936,
+        452,
+        5.8
+      ]
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1c",
+      "text": "Manning, the gardener, who will not let me dig.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        884,
+        460,
+        5
+      ],
+      "label": {
+        "text": "Manning",
+        "x": 885,
+        "y": 458
+      }
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1d-1",
+      "text": "Alfred, her second husband, some twenty years younger than she is. They married this April, and his room is next to hers.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        1036,
+        462,
+        4.4
+      ],
+      "label": {
+        "text": "Alfred",
+        "x": 1035,
+        "y": 404
+      }
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1d-2",
+      "text": "John and Lawrence can't stand him. Neither can Dorcas.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        1036,
+        462,
+        4.6
+      ]
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1e",
+      "text": "John, her elder stepson. He and Lawrence are Mr Cavendish's sons by his first wife.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        280,
+        560,
+        2
+      ],
+      "label": {
+        "text": "John",
+        "x": 250,
+        "y": 448
+      }
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1f",
+      "text": "Mary, John's wife. Quiet, and hard to read.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        430,
+        500,
+        2
+      ],
+      "label": {
+        "text": "Mary",
+        "x": 434,
+        "y": 358
+      }
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1g",
+      "text": "Lawrence, his younger brother, who reads poetry and says little.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        627,
+        470,
+        5
+      ],
+      "label": {
+        "text": "Lawrence",
+        "x": 627,
+        "y": 461
+      }
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1h",
+      "text": "Cynthia, a family friend, who works at the hospital dispensary.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        1380,
+        430,
+        1.4
+      ],
+      "label": {
+        "text": "Cynthia",
+        "x": 1380,
+        "y": 188
+      }
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1i",
+      "text": "Dorcas, the parlourmaid. Nothing in this house gets past her.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        963,
+        448,
+        5.5
+      ],
+      "label": {
+        "text": "Dorcas",
+        "x": 963,
+        "y": 439
+      }
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1j",
+      "text": "And the cook, who keeps my milk.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        740,
+        452,
+        5
+      ],
+      "label": {
+        "text": "The cook",
+        "x": 739,
+        "y": 444
+      }
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-1k",
+      "text": "That is everyone at home. Two more matter, and they are not here.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        960,
+        540,
+        1
+      ]
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-2b-1",
+      "text": "Evie Howard, Emily's companion for years. She ran this house beside her, and everyone did as Evie said.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        960,
+        560,
+        1.05
+      ]
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-2b-2",
+      "text": "Blunt, brisk, never still. John trusts her completely, and Mary begged her to stay.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        960,
+        700,
+        1.3,
+        7000
+      ]
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-2c-1",
+      "text": "She never hid what she thought of Alfred. After a quarrel with Emily, she packed her bag and left.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        700,
+        800,
+        1.6,
+        8000
+      ]
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-2c-2",
+      "text": "She always saved me the cream off the top. Nobody does now.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        640,
+        860,
+        1.8,
+        6000
+      ]
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-2d",
+      "text": "Dr Bauerstein, a famous London doctor, staying in the village to rest. Poisons are his speciality.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        640,
+        880,
+        1.9,
+        6000
+      ]
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-2e",
+      "text": "Now, the evening. Every evening at Styles is the same.",
+      "image": "images/film/intro-house-day.png",
+      "shot": [
+        960,
+        420,
+        2.2,
+        3500
+      ]
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-3a",
+      "text": "Every evening, the same. Emily never goes to bed without her cup of cocoa. At a quarter past seven, Dorcas brings it up the servants' stairs and sets it on the little table by the swing door, upstairs in the family's passage, and at eight she carries it into Emily's room for the night.",
+      "image": "images/film/intro-passage-dusk.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-3b",
+      "text": "At eight, coffee in the drawing-room. I am not allowed in.",
+      "image": "images/film/intro-drawing-room-dusk.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-3c-1",
+      "text": "And at bedtime, her tonic. Emily is getting on in years, and the doctor gave her a strengthening tonic from Coot's, the chemist in Tadminster. She swears it keeps her going.",
+      "image": "images/film/passage-door.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-3c-2",
+      "text": "She pours it herself, every night. Nobody else may touch it.",
+      "image": "images/film/passage-door.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-3d",
+      "text": "That evening was like any other. Or so I thought.",
+      "image": "images/film/passage-door.png",
+      "motion": "dim"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-4a",
+      "text": "That night I never reached my bed. I slept where I dropped, heavy as a stone, flat out on the passage floor.",
+      "image": "images/film/intro-passage-night.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-4b",
+      "text": "Once, a light went by in the dark, low and slow.",
+      "image": "images/film/intro-passage-night.png",
+      "motion": "glow"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-4c",
+      "text": "And a smell went with it: hay, and cows.",
+      "image": "images/film/intro-passage-night.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-4d",
+      "text": "When I woke, it was already morning, and I was still right here, on the open floor. I never do that. And my mouth tasted of stale sugar.",
+      "image": "images/room/A09.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-4e",
+      "text": "By then the whole house had been up for hours, and everyone was saying the same thing.",
+      "image": "images/room/A09.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-5a",
+      "text": "From what everyone was saying, this is what I pieced together.",
+      "image": "images/room/A09.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-5b",
+      "text": "Half past four. Emily's bell rings. Dorcas hears it and wakes John.",
+      "image": "images/film/passage-door.png",
+      "motion": "vignette"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-5c",
+      "text": "Her doors are bolted from the inside. Nobody can get in.",
+      "image": "images/film/passage-door.png",
+      "motion": "vignette"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-5d",
+      "text": "John and Lawrence break in through Alfred's room, Lawrence holding the candle. Alfred's bed is empty. He has been out all night.",
+      "image": "images/film/break-in-last.png",
+      "motion": "vignette"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-5e",
+      "text": "They find Emily in terrible convulsions.",
+      "image": "images/film/bedside-table.png",
+      "motion": "vignette"
+    },
+    {
+      "kind": "speech",
+      "id": "OP4",
+      "speaker": "emily",
+      "text": "Alfred... Alfred...",
+      "image": "images/film/bedside-table.png",
+      "motion": "vignette",
+      "seconds": 4
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-5g",
+      "text": "Just after five o'clock, she dies.",
+      "image": "images/film/hall-clock.png",
+      "motion": "vignette"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-5h",
+      "text": "John has sent the car racing to the village for a doctor. It brings back the nearest one, Dr Bauerstein. He comes too late.",
+      "image": "images/film/hall-clock.png",
+      "motion": "vignette"
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-6a",
+      "speaker": "bauerstein",
+      "text": "She is dead, Mr Cavendish. Convulsions like those mean strychnine, without any doubt.",
+      "image": "images/film/doctor-bag.png",
+      "motion": "vignette"
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-6b",
+      "speaker": "bauerstein",
+      "text": "A death by poison is a matter for the coroner. Nothing of hers may be touched until he has seen it. I have locked both her rooms, and sealed the purple despatch-case where she kept her private letters. There must be a post-mortem. Mr Cavendish, you will keep the keys.",
+      "image": "images/film/keys.png",
+      "motion": "vignette"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-6c",
+      "text": "So John holds Emily's keys now. Nobody opens her room without him.",
+      "image": "images/film/keys.png",
+      "motion": "vignette"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-6d",
+      "text": "That is all I could piece together. And then, this morning, the doorbell rang.",
+      "image": "images/room/A09.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-7a",
+      "text": "At the door stood a small, very neat gentleman with a large moustache. The police had sent him: Monsieur Hercule Poirot.",
+      "image": "images/film/poirot-arrives-last.png",
+      "motion": "push"
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-7b",
+      "text": "He is one of the Belgian refugees Emily helped in the village. In Belgium, they say, he was the finest detective of all.",
+      "image": "images/film/poirot-arrives-last.png",
+      "motion": "push"
+    }
+  ],
+  "intro:live": [
+    {
+      "kind": "speech",
+      "id": "intro/intro-7c",
+      "speaker": "poirot",
+      "text": "Ah. And who is this? A witness who goes everywhere, and whom nobody notices."
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-7d",
+      "speaker": "poirot",
+      "text": "Bonjour, mon chat. You and I, I think, shall work together."
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-8a",
+      "speaker": "poirot",
+      "text": "You go where I cannot, mon chat: under the doors, into any drawer left open a crack, up on every shelf. And people talk in front of a cat as if it were the furniture."
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-8b",
+      "text": "I see, I smell, I hear. I can even read. Nobody ever expects that."
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-8c",
+      "speaker": "poirot",
+      "text": "But a cat cannot ask a question, or turn a key. That is my part. I ask. I open what is locked. I take what people hand me, and show them what we have found."
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-8d",
+      "speaker": "poirot",
+      "text": "And at the end, I put it all together."
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-8e",
+      "text": "So when someone has more to say, when something is locked, or when I have a find to show someone, I fetch him."
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-8f",
+      "speaker": "poirot",
+      "text": "Just call, mon chat. One meow, and I come, unless I am busy."
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-8g",
+      "speaker": "poirot",
+      "text": "First, John's keys. Then take me to Madame's room: that seal is mine to break, and you must show me the way."
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-9a",
+      "speaker": "poirot",
+      "text": "One thing more, mon chat. This house will not stand still while we work."
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-9b",
+      "speaker": "poirot",
+      "text": "People talk when they think they are alone. Things are moved, or hidden. Something you looked at this morning may tell you more this afternoon."
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-9c",
+      "text": "And if I hear voices somewhere, or a strange noise, I go and see."
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-9d",
+      "speaker": "poirot",
+      "text": "Bien. And someone who told us nothing may tell us more, later."
+    },
+    {
+      "kind": "cat",
+      "id": "intro/intro-9e",
+      "text": "Anything that glows, or anyone with the little dots, has something for us. When they go still, there is nothing more, for now."
+    },
+    {
+      "kind": "speech",
+      "id": "intro/intro-9f",
+      "speaker": "poirot",
+      "text": "So keep an open mind, and your nose to the ground."
+    },
+    {
+      "kind": "speech",
+      "id": "OP17",
+      "speaker": "poirot",
+      "text": "You go where I cannot, mon ami. Bring me where I am needed, and I will ask.",
+      "wait": true
+    }
+  ],
+  "step:1": [
+    {
+      "kind": "cat",
+      "text": "Click a spot and Crumpet goes there."
+    }
+  ],
+  "step:2": [
+    {
+      "kind": "cat",
+      "text": "When Poirot is with you, click a person: he talks to them."
+    }
+  ],
+  "step:3": [
+    {
+      "kind": "cat",
+      "text": "Click Crumpet to meow, and Poirot comes."
+    }
+  ],
+  "step:4": [
+    {
+      "kind": "cat",
+      "text": "Hint asks Poirot when you are stuck."
+    },
+    {
+      "kind": "cat",
+      "text": "The notebook keeps what you found."
+    }
+  ],
+  "call:1": [
+    {
+      "kind": "speech",
+      "id": "call-1",
+      "speaker": "poirot",
+      "text": "You called, mon chat? Show me who needs asking, or what needs opening."
+    }
+  ],
+  "call:hint": [
+    {
+      "kind": "speech",
+      "id": "call-hint",
+      "speaker": "poirot",
+      "text": "You called, mon chat? Stuck, I think. Listen."
+    }
+  ],
+  "talk:first": [
+    {
+      "kind": "speech",
+      "id": "talk-first",
+      "speaker": "poirot",
+      "text": "I ask, mon chat, and you watch their faces. Choose what I should ask."
+    }
+  ],
+  "after:JC1": [
+    {
+      "kind": "speech",
+      "id": "after-JC1",
+      "speaker": "poirot",
+      "text": "Merci. I open, mon chat, but you go in first. Look well before I touch anything."
+    }
+  ],
+  "before:E17": [
+    {
+      "kind": "speech",
+      "id": "before-E17",
+      "speaker": "poirot",
+      "text": "Careful, mon chat! But these are not spills. Strips of a letter, rolled tight. Let me fit them together."
+    }
+  ],
+  "before:E24": [
+    {
+      "kind": "speech",
+      "id": "before-E24",
+      "speaker": "poirot",
+      "text": "Madame's desk, and Madame's own keys. What a woman locks away, she means no one to see. That is why we look."
+    }
+  ],
+  "before:E25": [
+    {
+      "kind": "speech",
+      "id": "before-E25",
+      "speaker": "poirot",
+      "text": "Her husband keeps his desk locked too. One of her keys may fit. Let us see what so tidy a man keeps."
+    }
+  ],
+  "before:E42": [
+    {
+      "kind": "speech",
+      "id": "before-E42",
+      "speaker": "poirot",
+      "text": "Written the day before she died. Read the date with me, mon chat. Slowly."
+    }
+  ],
+  "locked": [
+    {
+      "kind": "cat",
+      "text": "Locked. Poirot has her keys. I'll call him."
+    }
+  ],
+  "locked:E07": [
+    {
+      "kind": "cat",
+      "text": "Poirot must see her despatch-case first. I'll call him."
+    }
+  ],
+  "notice:room:A02": [
+    {
+      "kind": "tip",
+      "text": "Emily's bedroom is unlocked."
+    }
+  ],
+  "notice:got:JC1": [
+    {
+      "kind": "tip",
+      "text": "Poirot has John's keys."
+    }
+  ],
+  "notice:got:E42": [
+    {
+      "kind": "tip",
+      "text": "Poirot has Evie's letter."
+    }
+  ],
+  "notice:ready": [
+    {
+      "kind": "tip",
+      "text": "Poirot is ready to hear your case. Open Solve when you are."
+    }
+  ],
+  "notice:scene:S1": [
+    {
+      "kind": "tip",
+      "text": "Raised voices in the passage."
+    }
+  ],
+  "notice:scene:S2": [
+    {
+      "kind": "tip",
+      "text": "Low voices in the library."
+    }
+  ],
+  "notice:scene:S3": [
+    {
+      "kind": "tip",
+      "text": "Quiet talk in the garden."
+    }
+  ],
+  "notice:scene:S4": [
+    {
+      "kind": "tip",
+      "text": "Shouting in the garden."
+    }
+  ],
+  "notice:scene:S5": [
+    {
+      "kind": "tip",
+      "text": "Gossip from the kitchen."
+    }
+  ],
+  "notice:ev2:down": [
+    {
+      "kind": "tip",
+      "text": "A board creaks overhead."
+    }
+  ],
+  "notice:ev2:up": [
+    {
+      "kind": "tip",
+      "text": "A board creaks along the passage."
+    }
+  ],
+  "notice:busy": [
+    {
+      "kind": "tip",
+      "text": "Poirot is busy and cannot come just now."
+    }
+  ],
+  "how:room": [
+    {
+      "kind": "cat",
+      "text": "Click the drawer. I don't take orders; I simply agree."
+    }
+  ],
+  "how:ability": [
+    {
+      "kind": "cat",
+      "text": "Under, over, inside. Some places only I can reach."
+    }
+  ],
+  "how:person": [
+    {
+      "kind": "cat",
+      "text": "Click a person, then a topic. Poirot asks; I supply the charm."
+    }
+  ],
+  "how:panel": [
+    {
+      "kind": "cat",
+      "text": "Lost? Map shows the house. Characters shows who's who."
+    }
+  ],
+  "how:stuck": [
+    {
+      "kind": "cat",
+      "text": "Stuck? Press Hint. Poirot adores being asked."
+    }
+  ],
+  "end": [
+    {
+      "kind": "cat",
+      "text": "And that is how it was. Now, would someone please feed me?"
+    }
+  ],
+  "EV2": [
+    {
+      "kind": "sound",
+      "text": "A key turns in the passage lock.",
+      "image": "images/event/EV2.png",
+      "sound": "sounds/EV2-1.mp3",
+      "seconds": 3
+    },
+    {
+      "kind": "sound",
+      "text": "Slow steps.",
+      "image": "images/film/boots-1-last.png",
+      "motion": "push",
+      "seconds": 4
+    },
+    {
+      "kind": "sound",
+      "text": "A knife on leather.",
+      "image": "images/film/boots-1-last.png",
+      "sound": "sounds/EV2-3.mp3",
+      "seconds": 1
+    },
+    {
+      "kind": "sound",
+      "text": "A catch gives way.",
+      "image": "images/film/boots-1-last.png",
+      "seconds": 1
+    },
+    {
+      "kind": "sound",
+      "text": "Paper, torn into strips, one by one.",
+      "image": "images/film/boots-1-last.png",
+      "seconds": 2
+    },
+    {
+      "kind": "cat",
+      "text": "A pair of patent-leather boots, gleaming even in the dust.",
+      "image": "images/film/boots-1-last.png",
+      "seconds": 2
+    },
+    {
+      "kind": "cat",
+      "text": "A smell of bay rum.",
+      "image": "images/film/boots-1-last.png",
+      "seconds": 1
+    },
+    {
+      "kind": "sound",
+      "text": "Steps.",
+      "image": "images/film/boots-2-last.png",
+      "motion": "push",
+      "seconds": 4
+    },
+    {
+      "kind": "sound",
+      "text": "A small chink of china.",
+      "image": "images/film/boots-2-last.png",
+      "sound": "sounds/EV2-4.mp3",
+      "seconds": 3
+    },
+    {
+      "kind": "sound",
+      "text": "The boots go out. The lock turns again.",
+      "image": "images/film/boots-2-last.png",
+      "seconds": 3
+    },
+    {
+      "kind": "cat",
+      "text": "The vases are crooked, out of the row Poirot set straight.",
+      "image": "images/film/vases-crooked.png",
+      "motion": "push",
+      "seconds": 4
+    }
+  ],
+  "door:shut": [
+    {
+      "kind": "cat",
+      "text": "Shut for now. Pick a room on the Map; I go there."
+    }
+  ],
+  "door:shut:A02": [
+    {
+      "kind": "cat",
+      "text": "Her door is locked. John has the keys."
+    }
+  ],
+  "door:shut:A03": [
+    {
+      "kind": "cat",
+      "text": "Cynthia's door stays shut today. Her textbooks will have to wait."
+    }
+  ],
+  "door:shut:A04": [
+    {
+      "kind": "cat",
+      "text": "The boudoir waits. First, the room where she died."
+    }
+  ],
+  "door:shut:A05": [
+    {
+      "kind": "cat",
+      "text": "The drawing-room waits. The doctor said to touch nothing."
+    }
+  ],
+  "door:shut:A06": [
+    {
+      "kind": "cat",
+      "text": "Not the library yet. Old books can wait; her bedroom cannot."
+    }
+  ],
+  "door:shut:A07": [
+    {
+      "kind": "cat",
+      "text": "The kitchen comes later. Even my breakfast waits for her bedroom."
+    }
+  ],
+  "door:shut:A08": [
+    {
+      "kind": "cat",
+      "text": "The garden waits. The answers start upstairs, in her room."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+[
+  {
+    "n": 1,
+    "title": "The bolted room",
+    "stake": "Emily is dead. Who could reach her?",
+    "opensWhen": {
+      "all": []
+    },
+    "events": []
+  },
+  {
+    "n": 2,
+    "title": "Downstairs",
+    "stake": "The tonic, the cocoa, the coffee. Which one carried the poison?",
+    "opens": "Now open: the boudoir, the drawing-room, the library, the kitchen and the garden.",
+    "opensWhen": {
+      "all": [
+        {
+          "found": "E14"
+        },
+        {
+          "found": "E11"
+        },
+        {
+          "any": [
+            {
+              "found": "E13"
+            },
+            {
+              "found": "E05"
+            }
+          ]
+        },
+        {
+          "found": "PO3"
+        }
+      ]
+    },
+    "events": []
+  },
+  {
+    "n": 3,
+    "title": "A motor on the drive",
+    "stake": "A quarrel, a will, a parcel from the chemist. Who stands to gain?",
+    "opensWhen": {
+      "all": [
+        {
+          "found": "E31"
+        },
+        {
+          "found": "E23"
+        },
+        {
+          "found": "DO3"
+        }
+      ]
+    },
+    "events": [
+      "EV1"
+    ]
+  },
+  {
+    "n": 4,
+    "title": "The last document",
+    "stake": "Put it together, then make your case.",
+    "opensWhen": {
+      "all": [
+        {
+          "found": "E42"
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "found": "E29"
+                },
+                {
+                  "found": "E31"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "E29"
+                },
+                {
+                  "flag": "E35:planted"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "E29"
+                },
+                {
+                  "flag": "E36:planted"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "E31"
+                },
+                {
+                  "flag": "E35:planted"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "E31"
+                },
+                {
+                  "flag": "E36:planted"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "flag": "E35:planted"
+                },
+                {
+                  "flag": "E36:planted"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "events": [
+      "EV2"
+    ],
+    "solve": {
+      "_about": "D3 (Gloria, 2026-12-18, the simpler option): Solve opens, and Poirot says he is ready, once act 4 holds and the torn letter E17 is found; never in the creak's step.",
+      "needs": {
+        "all": [
+          {
+            "act": 4
+          },
+          {
+            "found": "E17"
+          }
+        ]
+      }
+    }
+  }
+]

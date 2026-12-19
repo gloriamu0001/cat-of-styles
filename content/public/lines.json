@@ -1,0 +1,697 @@
+[
+  {
+    "id": "PO1",
+    "speaker": "poirot",
+    "topic": "opening",
+    "tier": "extra",
+    "text": "Ah. A witness who goes everywhere and says nothing. You and I, mon chat, will work together."
+  },
+  {
+    "id": "PO2",
+    "speaker": "poirot",
+    "topic": "the mantelpiece",
+    "tier": "core",
+    "text": "<cat>Poirot sets the spill vases on the mantelpiece in a perfect row.</cat> Order, mon chat. When the hands are tidy, the mind is calm."
+  },
+  {
+    "id": "PO3",
+    "speaker": "poirot",
+    "topic": "the despatch-case",
+    "tier": "core",
+    "text": "<cat>Poirot looks at the despatch-case.</cat> Her private papers. The doctor has put his seal across this lock for the coroner, mon chat. It is opened before him and the family's lawyer, or not at all. <cat>He locks the case, pockets the key, picks up her bunch of keys.</cat> These, I think, will open her desk downstairs."
+  },
+  {
+    "id": "PO4",
+    "speaker": "poirot",
+    "topic": "the forced case",
+    "tier": "extra",
+    "text": "Sacré! I locked this case with my own hands, and now look. Someone has forced it, and taken something. Something small."
+  },
+  {
+    "id": "PO5",
+    "speaker": "poirot",
+    "topic": "handwriting",
+    "tier": "extra",
+    "text": "Every hand has its habits, mon chat. The slope, the loops, the way one makes a small e."
+  },
+  {
+    "id": "PO6",
+    "speaker": "poirot",
+    "topic": "accusation",
+    "tier": "extra",
+    "text": "Eh bien. Bring them all to the drawing-room. We will say it once, and we must say it right."
+  },
+  {
+    "id": "PO7",
+    "speaker": "poirot",
+    "topic": "not yet",
+    "tier": "extra",
+    "text": "Not yet, mon chat. Keep the question in your pocket."
+  },
+  {
+    "id": "PO8",
+    "speaker": "poirot",
+    "topic": "a step overhead",
+    "tier": "extra",
+    "text": "Mon chat. There is a step over our heads, where nobody should be. Go and see."
+  },
+  {
+    "id": "PO9",
+    "speaker": "poirot",
+    "topic": "one link",
+    "tier": "extra",
+    "text": "I lack one link, mon chat. But if the room is sure, we go."
+  },
+  {
+    "id": "PO9-wait",
+    "speaker": "poirot",
+    "topic": "the who",
+    "tier": "extra",
+    "text": "Not yet, mon chat. One link is still missing. Find it for me, and then we go."
+  },
+  {
+    "id": "AL1",
+    "speaker": "alfred",
+    "topic": "greeting",
+    "tier": "extra",
+    "text": "Monsieur Poirot. My poor Emily. Such a noble character. Ask me anything. I have nothing to hide."
+  },
+  {
+    "id": "AL2",
+    "speaker": "alfred",
+    "topic": "last night",
+    "tier": "extra",
+    "text": "I walked to the village with Dr Bauerstein, to see our land agent about the estate accounts. It grew late. I found I had forgotten the latch-key, so the land agent gave me a bed. I heard the dreadful news only this morning."
+  },
+  {
+    "id": "AL3",
+    "speaker": "alfred",
+    "topic": "coffee",
+    "tier": "extra",
+    "text": "I took my wife's coffee from the tray and carried it out. Someone was at the hall door, the doctor as it turned out, so I set the cup on the hall table. When I came back it was gone. I never drink coffee myself."
+  },
+  {
+    "id": "AL4",
+    "speaker": "alfred",
+    "topic": "quarrel",
+    "tier": "extra",
+    "text": "Quarrel? I did not quarrel with my wife. I was out walking in the woods the whole afternoon."
+  },
+  {
+    "id": "AL5",
+    "speaker": "alfred",
+    "topic": "Where were you on Monday evening?",
+    "tier": "core",
+    "needs": {
+      "found": "E01"
+    },
+    "text": "Monday? I was in the village, monsieur, as half the parish was. There was an entertainment at the schoolroom. I looked in at it, and I was home before eleven, and my wife was alive and well when I went up. Where I was at six o'clock, before that, is my own affair. I will not say. A gentleman has his reasons."
+  },
+  {
+    "id": "AL6",
+    "speaker": "alfred",
+    "topic": "the poison purchase",
+    "tier": "extra",
+    "text": "I bought no poison. There is no dog at Styles but the old sheepdog, and he is in perfect health."
+  },
+  {
+    "id": "AL7",
+    "speaker": "alfred",
+    "topic": "Evie",
+    "tier": "extra",
+    "text": "Evie has never liked me. She said wicked things to my wife and left. I bear her no grudge."
+  },
+  {
+    "id": "AL8",
+    "speaker": "alfred",
+    "topic": "dying words",
+    "tier": "extra",
+    "text": "She cried my name? She was calling for me, monsieur. She must have taken the doctor for me. He is bearded, as I am."
+  },
+  {
+    "id": "EH1",
+    "speaker": "evie",
+    "topic": "greeting",
+    "tier": "extra",
+    "text": "Poirot. Heard of you. Came the moment I got John's wire. Off night duty at Middlingham, straight into a hired car. Emily. Poor old Emily."
+  },
+  {
+    "id": "EH2",
+    "speaker": "evie",
+    "topic": "Alfred",
+    "tier": "extra",
+    "text": "That man did it. Told her he'd murder her in her bed. Nobody listened. Arrest him. Today."
+  },
+  {
+    "id": "EH3",
+    "speaker": "evie",
+    "topic": "Why did you leave Styles?",
+    "tier": "core",
+    "text": "Left on the sixth. Told Emily the truth about him to her face. She showed me the door.",
+    "needs": {
+      "flag": "EV1"
+    }
+  },
+  {
+    "id": "EH4",
+    "speaker": "evie",
+    "topic": "Did Emily write to you?",
+    "tier": "core",
+    "needs": {
+      "all": [
+        {
+          "found": "EH3"
+        },
+        {
+          "found": "DO3"
+        }
+      ]
+    },
+    "text": "<cat>Evie hands Poirot a letter.</cat> You'll want this. The letter she wrote me the night before she died, the seventeenth. 'Bury the hatchet,' she says. She'd found him out at last and wanted me back in this house. Two days too late."
+  },
+  {
+    "id": "EH5",
+    "speaker": "evie",
+    "topic": "Do you know about medicines?",
+    "tier": "core",
+    "needs": {
+      "all": [
+        {
+          "any": [
+            {
+              "found": "E14"
+            },
+            {
+              "found": "E13"
+            },
+            {
+              "found": "E29"
+            }
+          ]
+        },
+        {
+          "found": "MA6"
+        }
+      ]
+    },
+    "text": "Father was a doctor. Made up his medicines myself as a girl. Know more physic than that old fool Wilkins."
+  },
+  {
+    "id": "EH6",
+    "speaker": "evie",
+    "topic": "parcels",
+    "tier": "extra",
+    "text": "Course I saw to the parcels. Somebody had to. Half this house forever away."
+  },
+  {
+    "id": "EH7",
+    "speaker": "evie",
+    "topic": "method",
+    "tier": "extra",
+    "text": "Soaked fly papers, I dare say. Ask cook if she's missed any."
+  },
+  {
+    "id": "EH8",
+    "speaker": "evie",
+    "topic": "last night",
+    "tier": "extra",
+    "text": "Night duty. Convoy came in. Ask the hospital."
+  },
+  {
+    "id": "JC1",
+    "speaker": "john",
+    "topic": "Who has the keys to Emily's rooms?",
+    "tier": "core",
+    "text": "Poirot. Good of you to come. Bauerstein locked her rooms and gave me the keys. Here. You'd better have them. Not that it means much: every door key in that passage fits every lock."
+  },
+  {
+    "id": "JC2",
+    "speaker": "john",
+    "topic": "What happened when the bell rang?",
+    "tier": "core",
+    "text": "Dorcas woke me. The bell. Her doors were bolted, every one. Mary said Cynthia's door was fastened too. We broke in from Alfred's room. His bed hadn't been slept in. Earlier, if it matters, I carried the mater her coffee up from the hall table. Alfred had left it standing there when the doorbell went."
+  },
+  {
+    "id": "JC3",
+    "speaker": "john",
+    "topic": "How did Alfred come to Styles?",
+    "tier": "core",
+    "text": "Turned up from nowhere, calling himself a second cousin of Evie's. It was Evie who brought him here, you know. She had him to stay, she vouched for him, she put him next to the mater at dinner. Then she turned on him like a dog. Twenty years younger than the mater. Dash it, I can't haul him off to the police by the scruff of his neck."
+  },
+  {
+    "id": "JC4",
+    "speaker": "john",
+    "topic": "money",
+    "tier": "extra",
+    "text": "Styles comes to me under my father's will. It was only hers for life. Her own money's another thing. She made a new will every year, regular as Easter. It'll be in her desk."
+  },
+  {
+    "id": "JC5",
+    "speaker": "john",
+    "topic": "quarrel",
+    "tier": "extra",
+    "text": "A row? I heard there was some sort of row. Alfred, I expect."
+  },
+  {
+    "id": "JC6",
+    "speaker": "john",
+    "topic": "What does the law say about Alfred?",
+    "tier": "core",
+    "needs": {
+      "all": [
+        {
+          "found": "AL5"
+        },
+        {
+          "found": "MA3"
+        }
+      ]
+    },
+    "text": "I read for the Bar before I came home. One thing the law's firm on: once a jury acquits a man, he can never be tried for the same crime again. Never."
+  },
+  {
+    "id": "JC7",
+    "speaker": "john",
+    "topic": "Monday",
+    "tier": "extra",
+    "text": "Monday evening? I was out. Walking. Alone, if you must know."
+  },
+  {
+    "id": "JC8",
+    "speaker": "john",
+    "topic": "debts",
+    "tier": "extra",
+    "text": "I won't pretend I'm not hard up. Farming doesn't pay, and the mater held the purse strings."
+  },
+  {
+    "id": "MC1",
+    "speaker": "mary",
+    "topic": "How is the house this morning?",
+    "tier": "core",
+    "text": "Monsieur Poirot. I'm glad you've come. We are all thinking so much and saying so little."
+  },
+  {
+    "id": "MC2",
+    "speaker": "mary",
+    "topic": "Where were you when Emily fell ill?",
+    "tier": "core",
+    "text": "My alarm went at half past four. I was dressing for the milking in my own room when I heard her table go over."
+  },
+  {
+    "id": "MC3",
+    "speaker": "mary",
+    "topic": "What is your work at Styles?",
+    "tier": "core",
+    "text": "I work on the land, monsieur, the only one here who does. Smock, breeches and the green armlet that says I'm doing my bit. The cows don't care about tragedies.",
+    "needs": {
+      "found": "E08"
+    }
+  },
+  {
+    "id": "MC4",
+    "speaker": "mary",
+    "topic": "Who poured the coffee last night?",
+    "tier": "core",
+    "text": "I poured, as I always do. Six of us took coffee: Emily, John, Lawrence, Cynthia, myself, and Dr Bauerstein when he called. Alfred never touches it. I took Cynthia hers by the window.",
+    "needs": {
+      "found": "E05"
+    }
+  },
+  {
+    "id": "MC5",
+    "speaker": "mary",
+    "topic": "Where were you yesterday afternoon?",
+    "tier": "core",
+    "text": "I was reading on the bench under the boudoir window. There were voices. Something about scandal between husband and wife. I didn't listen.",
+    "needs": {
+      "any": [
+        {
+          "found": "E32"
+        },
+        {
+          "found": "S1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MC6",
+    "speaker": "mary",
+    "topic": "What is Dr Bauerstein to you?",
+    "tier": "core",
+    "text": "Dr Bauerstein is clever and amusing, and this house is a prison. Is that a crime?",
+    "needs": {
+      "found": "S3"
+    }
+  },
+  {
+    "id": "MC7",
+    "speaker": "mary",
+    "topic": "Did you ask Emily about a paper?",
+    "tier": "core",
+    "text": "A paper? I don't know what you mean.",
+    "needs": {
+      "found": "DO8"
+    }
+  },
+  {
+    "id": "MC8",
+    "speaker": "mary",
+    "topic": "Did Cynthia hear anything last night?",
+    "tier": "core",
+    "text": "Cynthia sleeps like the dead. She always has.",
+    "needs": {
+      "found": "CM2"
+    }
+  },
+  {
+    "id": "LC1",
+    "speaker": "lawrence",
+    "topic": "greeting",
+    "tier": "extra",
+    "text": "Monsieur Poirot. I'm afraid you've had a wasted journey. It was her heart. Wilkins always said it was weak."
+  },
+  {
+    "id": "LC2",
+    "speaker": "lawrence",
+    "topic": "What did you do when the alarm went up?",
+    "tier": "core",
+    "text": "I heard Dorcas knocking and took my candle round to wake everyone. The pink one, yes. Cynthia gave me a box at Christmas. A joke."
+  },
+  {
+    "id": "LC3",
+    "speaker": "lawrence",
+    "topic": "tonic theory",
+    "tier": "extra",
+    "text": "If it was poison, and I don't say it was, it could be her tonic. There's strychnine in it. Perhaps it built up over time. Or she took too much by mistake."
+  },
+  {
+    "id": "LC4",
+    "speaker": "lawrence",
+    "topic": "himself",
+    "tier": "extra",
+    "text": "I qualified as a doctor once. I gave it up. I write verse now. Nobody reads it."
+  },
+  {
+    "id": "LC5",
+    "speaker": "lawrence",
+    "topic": "the bolt",
+    "tier": "extra",
+    "text": "The door to Cynthia's room? Bolted. I happened to notice it particularly."
+  },
+  {
+    "id": "LC6",
+    "speaker": "lawrence",
+    "topic": "Wales",
+    "question": "Lawrence, what do you make of this?",
+    "tier": "extra",
+    "needs": {
+      "any": [
+        {
+          "shown": {
+            "item": "E37",
+            "to": "lawrence"
+          }
+        },
+        {
+          "shown": {
+            "item": "E31",
+            "to": "lawrence"
+          }
+        }
+      ]
+    },
+    "text": "A parcel from Parkson's? I was in Wales the whole end of June. Ask anyone."
+  },
+  {
+    "id": "LC7",
+    "speaker": "lawrence",
+    "topic": "Cynthia",
+    "tier": "extra",
+    "text": "Cynthia? She has no business being dragged into any of this."
+  },
+  {
+    "id": "CM1",
+    "speaker": "cynthia",
+    "topic": "greeting",
+    "tier": "extra",
+    "text": "Oh, Monsieur Poirot! Aunt Emily was so pleased when you came to the village. I can't believe any of it."
+  },
+  {
+    "id": "CM2",
+    "speaker": "cynthia",
+    "topic": "Did you hear anything last night?",
+    "tier": "core",
+    "text": "I slept through everything. Mary had to shake me awake. I've a simply beastly headache, and I never sleep heavily. Never."
+  },
+  {
+    "id": "CM3",
+    "speaker": "cynthia",
+    "topic": "sugar",
+    "tier": "extra",
+    "text": "Sugar? Never in coffee. Can't bear it."
+  },
+  {
+    "id": "CM4",
+    "speaker": "cynthia",
+    "topic": "Who made up Emily's sleeping powders?",
+    "tier": "core",
+    "needs": {
+      "all": [
+        {
+          "found": "E13"
+        },
+        {
+          "found": "DO6"
+        }
+      ]
+    },
+    "text": "I made up Aunt Emily's sleeping powders myself, in June, at the dispensary. Just bromide. Quite harmless on their own."
+  },
+  {
+    "id": "CM5",
+    "speaker": "cynthia",
+    "topic": "Where did your dispensing book go?",
+    "tier": "core",
+    "needs": {
+      "found": "E29"
+    },
+    "text": "My big dispensing book? It vanished from my room early in July. A few days later I found it on the library shelf. I never put it there."
+  },
+  {
+    "id": "CM6",
+    "speaker": "cynthia",
+    "topic": "Where were you on Monday night?",
+    "tier": "core",
+    "needs": {
+      "any": [
+        {
+          "found": "E01"
+        },
+        {
+          "found": "AL5"
+        },
+        {
+          "found": "E30"
+        }
+      ]
+    },
+    "text": "On Monday I stayed with friends after the entertainment. Aunt Emily insisted. Alfred had suggested it, she said, so I'd not be out late on the roads."
+  },
+  {
+    "id": "CM7",
+    "speaker": "cynthia",
+    "topic": "poisons",
+    "tier": "extra",
+    "text": "I handle poisons all day at the dispensary. That doesn't make me a poisoner!"
+  },
+  {
+    "id": "CM8",
+    "speaker": "cynthia",
+    "topic": "Lawrence",
+    "tier": "extra",
+    "text": "Lawrence? He can't bear the sight of me, I think."
+  },
+  {
+    "id": "DB1",
+    "speaker": "bauerstein",
+    "topic": "greeting",
+    "tier": "extra",
+    "text": "Monsieur Poirot. I am glad someone with sense is here. Wilkins wished to sign a certificate for heart failure. I insisted on a post-mortem."
+  },
+  {
+    "id": "DB3",
+    "speaker": "bauerstein",
+    "topic": "the death",
+    "tier": "extra",
+    "text": "The convulsions were tetanic: the body arched like a bow. Strychnine, without any doubt."
+  },
+  {
+    "id": "DB4",
+    "speaker": "bauerstein",
+    "topic": "cocoa",
+    "question": "Doctor, what do you make of this cocoa?",
+    "tier": "extra",
+    "text": "I tested the cocoa myself this morning with the reagents I carry. No strychnine. And cocoa could never hide it: one can taste strychnine at one part in seventy thousand. But there was a narcotic in that cup, and a narcotic can hold strychnine back for hours."
+  },
+  {
+    "id": "DB6",
+    "speaker": "bauerstein",
+    "topic": "Mary",
+    "tier": "extra",
+    "text": "Mary is a charming woman, and this house is a prison. We talk about ferns. You may make what you like of that."
+  },
+  {
+    "id": "DB7",
+    "speaker": "bauerstein",
+    "topic": "What do you make of the tonic bottle?",
+    "tier": "core",
+    "needs": {
+      "found": "E14"
+    },
+    "text": "<cat>The doctor tips the bottle to the light.</cat> Crystals, in the bottom of a strychnine mixture, and the prescription names nothing that would make them. Monsieur, there are substances that will not keep company with strychnine in one bottle.\n\n---\n\nAdd such a thing, and the strychnine will not stay in the liquid: it comes out and settles. What stands above is weak. What lies at the bottom is not weak at all.\n\n---\n\nWhat I cannot tell you from the glass is when it was done, or by whose hand. For the when: find out when this bottle came into the house, how many doses it held, and on which night the last of them was poured. That is arithmetic, and it is yours, not mine."
+  },
+  {
+    "id": "DO1",
+    "speaker": "dorcas",
+    "topic": "greeting",
+    "tier": "extra",
+    "text": "Oh, sir. Ten years I was with the mistress. Anything you need, sir. Anything."
+  },
+  {
+    "id": "DO2",
+    "speaker": "dorcas",
+    "topic": "What did you hear yesterday afternoon?",
+    "tier": "core",
+    "text": "I was passing the boudoir about four, sir, and the mistress was going on at someone. 'You have lied to me and deceived me,' she says. 'You need not think that any fear of publicity, or scandal between husband and wife, will stop me.' It was him, sir. Alfred. Whose else could it be?",
+    "needs": {
+      "act": 2
+    }
+  },
+  {
+    "id": "DO3",
+    "speaker": "dorcas",
+    "topic": "What happened after the quarrel?",
+    "tier": "core",
+    "needs": {
+      "all": [
+        {
+          "any": [
+            {
+              "found": "E23"
+            },
+            {
+              "found": "S1"
+            }
+          ]
+        },
+        {
+          "any": [
+            {
+              "found": "DO2"
+            },
+            {
+              "found": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    "text": "When she came in she'd asked me for stamps, and I'd none to give her. Then at five she rang for tea. She had a paper in her hand, sir, and she was trembling. 'Dorcas,' she says, 'I've had a great shock. Never trust a man, Dorcas.\n\n---\n\nScandal between husband and wife is a dreadful thing. I'd rather hush it up if I could.' After that she sat writing letters till supper: her lawyer, Evie and the caterers, and I took the three of them to the post myself before supper.\n\n---\n\nAnd she locked that paper away in her case, sir. Nothing's thrown away in this house, not so much as an envelope. Every scrap of waste paper goes in the sacks for the war, and the sacks are weighed. The mistress was very strict."
+  },
+  {
+    "id": "DO5",
+    "speaker": "dorcas",
+    "topic": "How did Emily take her tonic?",
+    "tier": "core",
+    "needs": {
+      "found": "E14"
+    },
+    "text": "She took her tonic every night at bedtime, sir, and poured it herself. She started each new bottle the night it came. Careful never to shake it; she said the bottom was bitter. She missed Monday, what with the entertainment, so last night's was the very last in the bottle."
+  },
+  {
+    "id": "DO6",
+    "speaker": "dorcas",
+    "topic": "How many sleeping powders were left?",
+    "tier": "core",
+    "needs": {
+      "found": "E13"
+    },
+    "text": "Her sleeping powders? Cynthia made them up in June. When I tidied her drawer, the last Saturday in June, there were five in the box. She's taken two since, for she always tells me. The last was Sunday. That box ought not to be empty, sir."
+  },
+  {
+    "id": "DO9",
+    "speaker": "dorcas",
+    "topic": "Does Evie get on with Alfred?",
+    "tier": "core",
+    "needs": {
+      "any": [
+        {
+          "found": "JC3"
+        },
+        {
+          "found": "EH3"
+        }
+      ]
+    },
+    "text": "Cousins, they call it. I'll tell you a queer thing, sir. The day Alfred first came to this house, it was Evie brought him in and sat him by the mistress at dinner. And after that the two of them never spoke.\n\n---\n\nNot good morning, not pass the salt, nothing, not in three months. Strangers would nod, sir. It takes work, not speaking to a body you live beside."
+  },
+  {
+    "id": "DO7",
+    "speaker": "dorcas",
+    "topic": "the cocoa",
+    "tier": "extra",
+    "text": "I left her cocoa on the little table by the swing door at quarter past seven, like always, and took it in at eight. There was salt or some such on the tray. I dusted it off with my apron."
+  },
+  {
+    "id": "DO8",
+    "speaker": "dorcas",
+    "topic": "Did anyone ask about a paper?",
+    "tier": "core",
+    "needs": {
+      "found": "DO3"
+    },
+    "text": "Before supper Mary was begging the mistress to show her a paper. The mistress said, 'My dear Mary, it has nothing to do with that matter.'"
+  },
+  {
+    "id": "MA1",
+    "speaker": "manning",
+    "topic": "greeting",
+    "tier": "extra",
+    "text": "Mornin', sir. Bad business. Bad business."
+  },
+  {
+    "id": "MA3",
+    "speaker": "manning",
+    "topic": "What is the village saying about Monday?",
+    "tier": "core",
+    "needs": {
+      "any": [
+        {
+          "found": "E01"
+        },
+        {
+          "found": "AL5"
+        }
+      ]
+    },
+    "text": "Monday at six? Alfred were walking Mrs Raikes home along the Abbey Farm road. Two mile and more from the village. Five folk saw 'em, my sister's husband one.\n\n---\n\nNot that it's him she's sweet on, mind. All the village knows which gentleman from the Hall goes visiting Abbey Farm. And it ain't the one with the beard."
+  },
+  {
+    "id": "MA5",
+    "speaker": "manning",
+    "topic": "Mary",
+    "tier": "extra",
+    "text": "Mary? Only lady here what works the land. Up at five for the milking, green armlet and all."
+  },
+  {
+    "id": "MA6",
+    "speaker": "manning",
+    "topic": "Whose writing is on the garden labels?",
+    "tier": "core",
+    "needs": {
+      "found": "E29"
+    },
+    "text": "Them beds are Evie's. Labels everything, she does, in them square capitals. 'E.H.' on every one."
+  }
+]

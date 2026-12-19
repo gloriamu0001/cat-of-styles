@@ -1,0 +1,20 @@
+{
+  "_about": "Step 4.1, Solve: the Make your case window (src/client/scenes/Case.ts). Questions and options only; the answer key is in content/secret/solution.json and reaches the player only inside reveal.json, after Submit. tools/strings.ts collects intro, greeting (Poirot's first Verdict line), text and every option text. Voices: case-intro and case-greeting (tools/voices.ts).",
+  "intro": "Now, mon chat. Tell me who, how and why. I will say how close you came, and then the whole story.",
+  "greeting": "Bien, mon chat. You have thought hard. Let us see how close you came.",
+  "questions": [
+    { "id": "who", "text": "Who did it? You can choose one name or more.", "people": ["alfred", "evie", "john", "mary", "lawrence", "cynthia", "bauerstein", "dorcas"] },
+    { "id": "how", "text": "How did the poison reach her?", "options": [
+      { "id": "a", "text": "In her coffee or her cocoa, stirred in on the evening she died, its bitterness hidden by the sugar." },
+      { "id": "b", "text": "In her tonic, a little added each night, building up in her body over the weeks until it killed her." },
+      { "id": "c", "text": "In her tonic, altered the day the bottle came, so its last dose held nearly all the poison." },
+      { "id": "d", "text": "In her tonic, poured into the bottle on the evening she died, so that one dose held all of it." }
+    ] },
+    { "id": "why", "text": "Why?", "options": [
+      { "id": "a", "text": "To stop a new will: that afternoon she found a betrayal, and that evening she sent for her lawyer." },
+      { "id": "b", "text": "Money and a secret love: her fortune under the will she had signed, planned long before." },
+      { "id": "c", "text": "To inherit Styles Court, the house and its land, before a quarrel could change who would have them." },
+      { "id": "d", "text": "To bury a scandal: she knew of a love affair in the house and meant to make it public that week." }
+    ] }
+  ]
+}

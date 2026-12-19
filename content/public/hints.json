@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "overhead",
+    "when": {
+      "all": [
+        {
+          "flag": "EV2"
+        },
+        {
+          "not": {
+            "here": "A02"
+          }
+        },
+        {
+          "not": {
+            "found": "E17"
+          }
+        },
+        {
+          "not": {
+            "found": "PO4"
+          }
+        }
+      ]
+    },
+    "soft": "Someone is walking where nobody should be, mon chat.",
+    "firm": "Up the stairs and under the door, my little colleague. Now, while he is still in there.",
+    "reason": "Someone creeps about up there while the house is busy below. He wants something, mon chat. Catch him at it before it is gone."
+  },
+  {
+    "id": "visitor",
+    "when": {
+      "all": [
+        {
+          "flag": "EV2"
+        },
+        {
+          "not": {
+            "poirot": "A02"
+          }
+        },
+        {
+          "not": {
+            "found": "E17"
+          }
+        }
+      ]
+    },
+    "soft": "Someone went to Madame's room for a reason, mon chat.",
+    "firm": "Bring Poirot to Madame's room, and knock over what the visitor touched."
+  },
+  {
+    "id": "vases",
+    "when": {
+      "all": [
+        {
+          "flag": "EV2"
+        },
+        {
+          "found": "PO4"
+        },
+        {
+          "not": {
+            "found": "E17"
+          }
+        }
+      ]
+    },
+    "soft": "This morning I put that mantelpiece in order. Look at it now.",
+    "firm": "Something was taken from the case and hidden close by. A vase can hold more than spills.",
+    "reason": "A man in a hurry hides a thing close to where he took it. What on that mantelpiece has moved since this morning?"
+  },
+  {
+    "id": "arrival",
+    "when": {
+      "all": [
+        {
+          "flag": "EV1"
+        },
+        {
+          "not": {
+            "found": "EH4"
+          }
+        }
+      ]
+    },
+    "soft": "A motor on the drive, and a loud voice in the hall. Who has come back?",
+    "firm": "Evie is back. Take me to her: why did she leave, and did Emily write?"
+  },
+  {
+    "id": "scene-S4",
+    "when": {
+      "all": [
+        {
+          "flag": "EV1"
+        },
+        {
+          "not": {
+            "found": "S4"
+          }
+        }
+      ]
+    },
+    "soft": "Raised voices outside, mon chat. Who is quarrelling in the garden?",
+    "firm": "Go to the garden, by the potting shed, and listen."
+  },
+  {
+    "id": "scene-S5",
+    "when": {
+      "all": [
+        {
+          "flag": "EV1"
+        },
+        {
+          "not": {
+            "found": "S5"
+          }
+        }
+      ]
+    },
+    "soft": "Who knows everything that happens in a house like this?",
+    "firm": "Go to the kitchen, and listen to Dorcas and the cook."
+  },
+  {
+    "id": "scene-S1",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "JC1"
+        },
+        {
+          "not": {
+            "found": "S1"
+          }
+        }
+      ]
+    },
+    "soft": "Who talks upstairs when they think nobody is listening?",
+    "firm": "Go along the left-wing passage, and listen."
+  },
+  {
+    "id": "scene-S2",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "E05"
+        },
+        {
+          "not": {
+            "found": "S2"
+          }
+        }
+      ]
+    },
+    "soft": "The library is very quiet. Is someone talking in there?",
+    "firm": "Go to the library, mon chat, and listen."
+  },
+  {
+    "id": "scene-S3",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "any": [
+            {
+              "found": "E11"
+            },
+            {
+              "found": "E34"
+            }
+          ]
+        },
+        {
+          "not": {
+            "found": "S3"
+          }
+        }
+      ]
+    },
+    "soft": "Who walks in the garden this morning, and with whom?",
+    "firm": "Go to the garden, and keep low."
+  },
+  {
+    "id": "bedroom",
+    "when": {
+      "not": {
+        "found": "JC1"
+      }
+    },
+    "soft": "The family has the keys, I think.",
+    "firm": "John was given the keys. Let us ask him.",
+    "reason": "A locked room keeps its secrets until someone hands over the key. And the keys went to the man of the house."
+  },
+  {
+    "id": "madame-room",
+    "when": {
+      "all": [
+        {
+          "found": "JC1"
+        },
+        {
+          "visited": "A02"
+        },
+        {
+          "not": {
+            "found": "PO3"
+          }
+        }
+      ]
+    },
+    "soft": "I have not yet seen Madame's room for myself, mon chat.",
+    "firm": "Take me up to Madame's room and call me there. Her despatch-case and her keys are for my hands, not for paws.",
+    "reason": "Her private papers, mon chat. They must pass through my hands, properly, so that nobody can say later that a thing was touched."
+  },
+  {
+    "id": "bottle",
+    "when": {
+      "all": [
+        {
+          "found": "JC1"
+        },
+        {
+          "not": {
+            "found": "E14"
+          }
+        }
+      ]
+    },
+    "soft": "Coffee, cocoa... what else did Madame swallow every night?",
+    "firm": "Look on the wash-stand, behind the jug.",
+    "reason": "Madame took her tonic every evening. Something she drank from each night is worth a very close look."
+  },
+  {
+    "id": "act-2",
+    "when": {
+      "all": [
+        {
+          "found": "E14"
+        },
+        {
+          "not": {
+            "act": 2
+          }
+        },
+        {
+          "not": {
+            "all": [
+              {
+                "found": "E11"
+              },
+              {
+                "any": [
+                  {
+                    "found": "E13"
+                  },
+                  {
+                    "found": "E05"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "soft": "The tonic is one thing. But Madame had her cocoa and her coffee too. What else did she take at night?",
+    "firm": "The cocoa on the chest of drawers, the box in the wash-stand drawer, the stain by the window.",
+    "reason": "Everything she swallowed that night is a way the poison could have come. Look at each one before we choose."
+  },
+  {
+    "id": "who-had-bottle",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "not": {
+            "found": "E31"
+          }
+        }
+      ]
+    },
+    "soft": "Every parcel that comes to this door is signed for.",
+    "firm": "The book by the kitchen door. Look for 5 July.",
+    "reason": "A bottle passes through many hands between the chemist and the bedside. The parcel book says whose."
+  },
+  {
+    "id": "blotter",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "not": {
+            "act": 3
+          }
+        },
+        {
+          "not": {
+            "found": "E23"
+          }
+        }
+      ]
+    },
+    "soft": "Madame wrote something on her last afternoon. Where would the ink still show?",
+    "firm": "The blotter on her desk, in the boudoir."
+  },
+  {
+    "id": "quarrel-four",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "not": {
+            "act": 3
+          }
+        },
+        {
+          "not": {
+            "found": "DO2"
+          }
+        },
+        {
+          "not": {
+            "found": "S1"
+          }
+        }
+      ]
+    },
+    "soft": "Who in this house hears everything that happens downstairs?",
+    "firm": "Dorcas. Ask her what she heard yesterday afternoon."
+  },
+  {
+    "id": "quarrel",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "not": {
+            "act": 3
+          }
+        },
+        {
+          "any": [
+            {
+              "found": "E23"
+            },
+            {
+              "found": "S1"
+            }
+          ]
+        },
+        {
+          "not": {
+            "found": "DO3"
+          }
+        },
+        {
+          "any": [
+            {
+              "found": "DO2"
+            },
+            {
+              "found": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    "soft": "Something upset Madame after the quarrel. Who brought her tea?",
+    "firm": "Dorcas. Ask her what happened after the quarrel."
+  },
+  {
+    "id": "act-3",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "not": {
+            "act": 3
+          }
+        }
+      ]
+    },
+    "soft": "The house has more to say downstairs, mon chat.",
+    "firm": "The desk and the kitchen first, mon chat.",
+    "reason": "The bedroom has told us what it can. The house keeps its papers and its gossip downstairs."
+  },
+  {
+    "id": "planted",
+    "when": {
+      "all": [
+        {
+          "act": 3
+        },
+        {
+          "not": {
+            "act": 4
+          }
+        },
+        {
+          "any": [
+            {
+              "not": {
+                "flag": "E35:planted"
+              }
+            },
+            {
+              "not": {
+                "flag": "E36:planted"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "soft": "A lid thumped and a drawer was pushed shut. Who was in such a hurry?",
+    "firm": "Look again in the dressing-up chest in the passage, and in John's bottom drawer, where you sleep."
+  },
+  {
+    "id": "act-4",
+    "when": {
+      "all": [
+        {
+          "act": 3
+        },
+        {
+          "not": {
+            "act": 4
+          }
+        }
+      ]
+    },
+    "soft": "Let us leave the right wing for a while.",
+    "firm": "Evie may have more to tell us, and so may the garden and the passage. Then we shall come back up here.",
+    "reason": "Upstairs has said all it can for now. What came to the house today, and what the garden and the passage hide, will tell us where to look next."
+  },
+  {
+    "id": "coffee-cocoa",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "not": {
+            "found": "E28"
+          }
+        }
+      ]
+    },
+    "soft": "What does the cocoa smell of, mon chat? And where did the coffee go?",
+    "firm": "The library has a book on poisons. It will tell us what cocoa can and cannot hide.",
+    "reason": "Strychnine is very bitter, mon chat. Could cocoa hide that taste? Could coffee? The book will say.",
+    "chain": "tonic"
+  },
+  {
+    "id": "doses",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "E14"
+        },
+        {
+          "not": {
+            "found": "DO5"
+          }
+        }
+      ]
+    },
+    "soft": "How did Madame take her tonic, and when did each bottle begin?",
+    "firm": "Ask Dorcas how Madame took her tonic.",
+    "chain": "tonic"
+  },
+  {
+    "id": "crystals",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "not": {
+            "found": "E29"
+          }
+        },
+        {
+          "not": {
+            "found": "DB7"
+          }
+        }
+      ]
+    },
+    "soft": "Cynthia works with medicines all day. Such people leave books about.",
+    "firm": "Doctor Bauerstein knows his poisons. Ask him about the bottle.",
+    "reason": "Crystals do not grow in a bottle by themselves. Ask a man who knows his medicines what makes them form.",
+    "chain": "bromide"
+  },
+  {
+    "id": "powders-left",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "E13"
+        },
+        {
+          "not": {
+            "found": "DO6"
+          }
+        }
+      ]
+    },
+    "soft": "That box is empty. How many powders were in it, mon chat?",
+    "firm": "Ask Dorcas how many powders were left. Then ask Cynthia.",
+    "chain": "bromide"
+  },
+  {
+    "id": "powders",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "E13"
+        },
+        {
+          "not": {
+            "found": "CM4"
+          }
+        },
+        {
+          "found": "DO6"
+        }
+      ]
+    },
+    "soft": "Who made up those sleeping powders, and when?",
+    "firm": "Ask Cynthia about the powders in the box.",
+    "chain": "bromide"
+  },
+  {
+    "id": "bell-wire",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "E14"
+        },
+        {
+          "not": {
+            "found": "E30"
+          }
+        }
+      ]
+    },
+    "soft": "Did every bell in this house work on Monday, mon chat?",
+    "firm": "Look at the bell wire in the kitchen.",
+    "chain": "monday"
+  },
+  {
+    "id": "will",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "E15"
+        },
+        {
+          "not": {
+            "found": "E24"
+          }
+        }
+      ]
+    },
+    "soft": "Who gains if Madame dies? What does her will say?",
+    "firm": "Her desk in the boudoir. Bring me: her keys are in my pocket, and I will open it.",
+    "chain": "money"
+  },
+  {
+    "id": "evie-chemistry",
+    "when": {
+      "all": [
+        {
+          "found": "E29"
+        },
+        {
+          "not": {
+            "found": "MA6"
+          }
+        }
+      ]
+    },
+    "soft": "Who in this house labels everything?",
+    "firm": "The gardener knows those square capitals. Then look at the bookmark.",
+    "reason": "Initials on a page are only letters until we know whose hand writes them. Match the hand, and we know who read that book.",
+    "chain": "evie"
+  },
+  {
+    "id": "handwriting",
+    "when": {
+      "all": [
+        {
+          "found": "E17"
+        },
+        {
+          "not": {
+            "found": "E25"
+          }
+        }
+      ]
+    },
+    "soft": "Every hand has its habits, mon chat. The slope, the loops, the way one makes a small e.",
+    "firm": "Violet ink, and a small e like a backwards 3. Where have we seen that hand at work?",
+    "reason": "A letter with no signature still has a writer. Find the same ink and the same hand in someone's papers, and we know whose letter it is.",
+    "chain": "alfred"
+  },
+  {
+    "id": "partner",
+    "when": {
+      "all": [
+        {
+          "found": "E17"
+        },
+        {
+          "any": [
+            {
+              "not": {
+                "found": "E31"
+              }
+            },
+            {
+              "not": {
+                "found": "E29"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "soft": "He tore two pieces away, mon chat. Ask yourself what a careful man removes.",
+    "firm": "The letter proves a partner, not a name. Who had the bottle, the book and the parcel?",
+    "reason": "Could one person have done every part of this? Who took the parcel, who read the book, and who wrote the letter?",
+    "chain": "two"
+  },
+  {
+    "id": "two-places",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "E01"
+        },
+        {
+          "not": {
+            "found": "MA3"
+          }
+        }
+      ]
+    },
+    "soft": "Where was Alfred at six on Monday, and who saw him?",
+    "firm": "Manning hears the village talk. Ask him in the garden.",
+    "chain": "two"
+  },
+  {
+    "id": "old-friends",
+    "when": {
+      "all": [
+        {
+          "act": 2
+        },
+        {
+          "found": "JC3"
+        },
+        {
+          "not": {
+            "found": "DO9"
+          }
+        }
+      ]
+    },
+    "soft": "How did Alfred first come to this house, and who brought him?",
+    "firm": "Dorcas has known them both for years. Ask her whether Evie gets on with Alfred.",
+    "chain": "love"
+  },
+  {
+    "id": "last-document",
+    "when": {
+      "all": [
+        {
+          "act": 4
+        },
+        {
+          "found": "PO4"
+        },
+        {
+          "not": {
+            "found": "E17"
+          }
+        }
+      ]
+    },
+    "soft": "I lack one link, mon chat. One more document matters. Where has it gone?",
+    "firm": "Someone opened her despatch-case. Take me to her bedroom: I must see what lies near it."
+  },
+  {
+    "id": "think-tonic",
+    "when": {
+      "all": [
+        {
+          "act": 4
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "found": "E14"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "DO5"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "E05"
+                },
+                {
+                  "found": "E11"
+                },
+                {
+                  "found": "E28"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "soft": "Coffee, cocoa, tonic. Which of them could hide the bitter taste, and which was she sure to take?",
+    "firm": "Think of the coffee, the cocoa tray and the tonic bottle. Which one did she take every night at bedtime?"
+  },
+  {
+    "id": "think-crystals",
+    "when": {
+      "all": [
+        {
+          "act": 4
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "found": "E29"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "DB7"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "E13"
+                },
+                {
+                  "found": "CM4"
+                },
+                {
+                  "found": "DO6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "soft": "Why should crystals lie at the bottom of a strychnine tonic?",
+    "firm": "Look again at the crystals at the bottom of the bottle. What else did Madame take that will not keep company with strychnine?"
+  },
+  {
+    "id": "think-monday",
+    "when": {
+      "all": [
+        {
+          "act": 4
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "found": "E14"
+                },
+                {
+                  "found": "DO5"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "E30"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "E01"
+                },
+                {
+                  "found": "CM6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "soft": "Twelve doses from the fifth. Count the nights, and remember Monday.",
+    "firm": "Much happened on Monday, mon chat. Who could know, weeks before, which night the last dose would fall?"
+  },
+  {
+    "id": "think-hand",
+    "when": {
+      "all": [
+        {
+          "act": 4
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "found": "E17"
+                },
+                {
+                  "found": "E25"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "flag": "seen:E07:2"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "AL5"
+                },
+                {
+                  "found": "MA3"
+                },
+                {
+                  "found": "E01"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "soft": "Every paper has its writer, mon chat. Whose hand wrote each one we have found?",
+    "firm": "Lay the papers you have found side by side. Which hands match, and which do not?"
+  },
+  {
+    "id": "think-parcel",
+    "when": {
+      "all": [
+        {
+          "act": 4
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "found": "E31"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "E29"
+                },
+                {
+                  "found": "MA6"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "flag": "E35:planted"
+                },
+                {
+                  "flag": "E36:planted"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "soft": "Someone handled the poison before it reached her. Whose hands, mon chat?",
+    "firm": "Read the parcel book again. Whose initials do you see, and where else have you met them?"
+  },
+  {
+    "id": "think-two",
+    "when": {
+      "all": [
+        {
+          "act": 4
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "found": "E17"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "S4"
+                },
+                {
+                  "flag": "seen:E07:2"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "JC3"
+                },
+                {
+                  "found": "E42"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "JC6"
+                },
+                {
+                  "found": "AL5"
+                },
+                {
+                  "found": "MA3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "soft": "Could one person be in two places at the same hour, mon chat?",
+    "firm": "Think of everything that was done, and where each person was at that hour. Could one pair of hands have done it all?"
+  },
+  {
+    "id": "think-money",
+    "when": {
+      "all": [
+        {
+          "act": 4
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "found": "E24"
+                },
+                {
+                  "found": "E23"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "E17"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "E14"
+                },
+                {
+                  "found": "DO5"
+                },
+                {
+                  "found": "E30"
+                },
+                {
+                  "found": "CM6"
+                },
+                {
+                  "found": "E01"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "soft": "Who gains by her death, mon chat? Think of her money, and who would have it.",
+    "firm": "Who would gain by her death? And was the plan made before she could change her mind, or after?"
+  },
+  {
+    "id": "think-heart",
+    "when": {
+      "all": [
+        {
+          "act": 4
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "found": "E17"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "S4"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "found": "DO9"
+                },
+                {
+                  "found": "JC3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "soft": "Two people who quarrel in front of everyone. Is it hatred, mon chat, or a show?",
+    "firm": "Two people who quarrel so loudly. Watch what each one does when the other is not looking."
+  },
+  {
+    "id": "accusation",
+    "when": {
+      "flag": "solve-ready"
+    },
+    "soft": "You have found what matters, mon chat. Think: who gains, and when was the poison set?",
+    "firm": "When you are sure, press Solve, and tell me who did it."
+  }
+]

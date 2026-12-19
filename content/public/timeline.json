@@ -1,0 +1,429 @@
+[
+  {
+    "when": "Spring 1917",
+    "what": "Alfred comes to Styles, brought by Evie, and marries Emily",
+    "opens": [
+      "JC3"
+    ],
+    "says": [
+      {
+        "id": "JC3",
+        "who": "john",
+        "text": "Evie brought him here and vouched for him"
+      },
+      {
+        "id": "DO9",
+        "who": "dorcas",
+        "text": "After that day, the two of them never spoke"
+      }
+    ]
+  },
+  {
+    "when": "20 April",
+    "what": "Emily signs a will leaving everything to her husband",
+    "opens": [
+      "E24"
+    ]
+  },
+  {
+    "when": "June",
+    "what": "Cynthia makes up Emily's sleeping powders",
+    "opens": [
+      "CM4",
+      "DO6"
+    ],
+    "says": [
+      {
+        "id": "CM4",
+        "who": "cynthia",
+        "text": "Just bromide, quite harmless on its own"
+      },
+      {
+        "id": "DO6",
+        "who": "dorcas",
+        "text": "Cynthia made them up in June"
+      }
+    ]
+  },
+  {
+    "when": "29 June",
+    "what": "A parcel from Parkson's, London, comes for Lawrence; E.H. takes it in",
+    "opens": [
+      "E31"
+    ],
+    "says": [
+      {
+        "id": "LC6",
+        "who": "lawrence",
+        "text": "He was in Wales the whole end of June"
+      }
+    ]
+  },
+  {
+    "when": "Sat 30 June",
+    "what": "Five sleeping powders are in the box",
+    "opens": [
+      "DO6"
+    ],
+    "says": [
+      {
+        "id": "DO6",
+        "who": "dorcas",
+        "text": "Emily took two since, the last on Sunday"
+      }
+    ]
+  },
+  {
+    "when": "Early July",
+    "what": "Cynthia's dispensing book turns up in the library",
+    "opens": [
+      "CM5"
+    ],
+    "says": [
+      {
+        "id": "CM5",
+        "who": "cynthia",
+        "text": "It vanished from her room; she never put it in the library"
+      }
+    ]
+  },
+  {
+    "when": "June to early July",
+    "what": "The garden beds are sown, each with a label in square capitals",
+    "opens": [
+      "MA6"
+    ],
+    "says": [
+      {
+        "id": "MA6",
+        "who": "manning",
+        "text": "The E.H. labels in the garden are Evie's"
+      }
+    ]
+  },
+  {
+    "when": "5 July",
+    "what": "The tonic arrives: 12 doses",
+    "opens": [
+      "E14"
+    ],
+    "says": [
+      {
+        "id": "DO5",
+        "who": "dorcas",
+        "text": "Emily started each new bottle the night it came"
+      }
+    ]
+  },
+  {
+    "when": "5 July, at the back door",
+    "what": "E.H. takes in a large bottle from Coot's and carries it up",
+    "opens": [
+      "E31"
+    ]
+  },
+  {
+    "when": "6 July",
+    "what": "Evie leaves Styles after a row with Emily",
+    "opens": [
+      "EH3"
+    ],
+    "says": [
+      {
+        "id": "EH3",
+        "who": "evie",
+        "text": "She told Emily the truth about Alfred"
+      }
+    ]
+  },
+  {
+    "when": "Sun 15 July",
+    "what": "Emily takes a sleeping powder, her last",
+    "opens": [
+      "DO6"
+    ],
+    "says": [
+      {
+        "id": "DO6",
+        "who": "dorcas",
+        "text": "The last powder was on Sunday"
+      }
+    ]
+  },
+  {
+    "when": "Mon 16 July",
+    "what": "The bell wire to Emily's room is found broken",
+    "opens": [
+      "E30"
+    ]
+  },
+  {
+    "when": "Mon 16 July, about 6 pm",
+    "what": "Strychnine is bought at the chemist's, in Alfred's name",
+    "opens": [
+      "E01"
+    ],
+    "says": [
+      {
+        "id": "AL5",
+        "who": "alfred",
+        "text": "In the village; will not say where he was at six"
+      },
+      {
+        "id": "MA3",
+        "who": "manning",
+        "text": "Alfred was walking Mrs Raikes home"
+      }
+    ]
+  },
+  {
+    "when": "Mon 16 July, evening",
+    "what": "The schoolroom entertainment",
+    "opens": [
+      "AL5",
+      "CM6",
+      "DO5"
+    ],
+    "says": [
+      {
+        "id": "AL5",
+        "who": "alfred",
+        "text": "Looked in at the entertainment; home before eleven"
+      },
+      {
+        "id": "CM6",
+        "who": "cynthia",
+        "text": "Stayed with friends, at Alfred's suggestion"
+      },
+      {
+        "id": "DO5",
+        "who": "dorcas",
+        "text": "Emily missed her tonic"
+      }
+    ]
+  },
+  {
+    "when": "Tue 17 July, morning",
+    "what": "The bell wire is renewed",
+    "opens": [
+      "E30"
+    ]
+  },
+  {
+    "when": "Tue 17 July, 4 pm",
+    "what": "Emily quarrels with someone in the boudoir",
+    "opens": [
+      "DO2"
+    ],
+    "says": [
+      {
+        "id": "DO2",
+        "who": "dorcas",
+        "text": "She thinks it was Alfred",
+        "clash": [
+          "S1"
+        ]
+      },
+      {
+        "id": "S1",
+        "who": "mary",
+        "text": "It was John, not Alfred"
+      },
+      {
+        "id": "MC5",
+        "who": "mary",
+        "text": "Reading on the bench under the window; she did not listen",
+        "clash": [
+          "S1"
+        ]
+      }
+    ]
+  },
+  {
+    "when": "Tue 17 July, 5 pm",
+    "what": "Emily rings for tea, trembling, a paper in her hand",
+    "opens": [
+      "DO3",
+      "S5"
+    ],
+    "says": [
+      {
+        "id": "DO3",
+        "who": "dorcas",
+        "text": "'Never trust a man, Dorcas'"
+      },
+      {
+        "id": "S5",
+        "who": "cook",
+        "text": "At her desk, Emily went white"
+      }
+    ]
+  },
+  {
+    "when": "Tue 17 July, evening",
+    "what": "Emily writes to her lawyer: 'an entirely new will'",
+    "opens": [
+      "E23"
+    ]
+  },
+  {
+    "when": "Tue 17 July, until supper",
+    "what": "Emily writes three letters; Dorcas posts them",
+    "opens": [
+      "DO3"
+    ],
+    "says": [
+      {
+        "id": "DO3",
+        "who": "dorcas",
+        "text": "Letters to the lawyer, to Evie and to the caterers"
+      }
+    ]
+  },
+  {
+    "when": "Dated 17 July",
+    "what": "Emily writes to Evie: 'Can we not bury the hatchet?'",
+    "opens": [
+      "EH4",
+      "E42"
+    ],
+    "says": [
+      {
+        "id": "EH4",
+        "who": "evie",
+        "text": "Emily wrote to her the night before she died"
+      }
+    ]
+  },
+  {
+    "when": "Tue 17 July, before supper",
+    "what": "Mary begs Emily to show her the paper",
+    "opens": [
+      "DO8"
+    ],
+    "says": [
+      {
+        "id": "DO8",
+        "who": "dorcas",
+        "text": "Emily said it had nothing to do with 'that matter'"
+      }
+    ]
+  },
+  {
+    "when": "Tue 17 July, after dinner",
+    "what": "Emily's coffee, left on the hall table, is carried up",
+    "opens": [
+      "JC2"
+    ],
+    "says": [
+      {
+        "id": "JC2",
+        "who": "john",
+        "text": "Carried it up himself; Alfred had left it there"
+      },
+      {
+        "id": "MC4",
+        "who": "mary",
+        "text": "Poured the coffee; Alfred never touches it"
+      }
+    ]
+  },
+  {
+    "when": "Tue 17 July, bedtime",
+    "what": "Emily takes her tonic and her cocoa",
+    "opens": [
+      "DO5",
+      "E11"
+    ],
+    "says": [
+      {
+        "id": "DO5",
+        "who": "dorcas",
+        "text": "The dose was the very last in the bottle"
+      }
+    ]
+  },
+  {
+    "when": "Tue 17 July, night",
+    "what": "Alfred is not at home",
+    "opens": [
+      "intro",
+      "E18"
+    ]
+  },
+  {
+    "when": "Wed 18 July, 4:30 am",
+    "what": "The bell rings; Emily's doors are bolted; the family breaks in through Alfred's room",
+    "opens": [
+      "intro"
+    ],
+    "says": [
+      {
+        "id": "JC2",
+        "who": "john",
+        "text": "Dorcas woke him; Emily's doors were bolted"
+      },
+      {
+        "id": "MC2",
+        "who": "mary",
+        "text": "Dressing for the milking in her own room",
+        "clash": [
+          "E08",
+          "E41"
+        ]
+      },
+      {
+        "id": "LC2",
+        "who": "lawrence",
+        "text": "Took his pink candle round to wake everyone"
+      },
+      {
+        "id": "CM2",
+        "who": "cynthia",
+        "text": "Slept through everything"
+      }
+    ]
+  },
+  {
+    "when": "Wed 18 July, just after 5 am",
+    "what": "Emily dies, crying 'Alfred'",
+    "opens": [
+      "intro"
+    ]
+  },
+  {
+    "when": "Wed 18 July, morning",
+    "what": "The lawyer, Mr W., was due to call",
+    "opens": [
+      "E23"
+    ]
+  },
+  {
+    "when": "Today, morning",
+    "what": "Poirot arrives at Styles",
+    "opens": [
+      "intro"
+    ]
+  },
+  {
+    "when": "Today, late morning",
+    "what": "A motor on the drive, and a loud voice in the hall",
+    "opens": [
+      "EV1"
+    ]
+  },
+  {
+    "when": "Today, afternoon",
+    "what": "Someone forces Emily's despatch-case",
+    "opens": [
+      "PO4"
+    ],
+    "says": [
+      {
+        "id": "PO4",
+        "who": "poirot",
+        "text": "He locked the case himself; something small is gone"
+      }
+    ]
+  }
+]

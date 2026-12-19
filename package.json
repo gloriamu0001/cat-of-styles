@@ -1,0 +1,24 @@
+{
+  "name": "cat-of-styles",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "vitest run --dir tests",
+    "dev": "vite",
+    "build": "node tools/reveal.ts && vite build",
+    "preview": "vite preview",
+    "voices": "node --env-file=.env tools/voices.ts"
+  },
+  "type": "module",
+  "dependencies": {
+    "@types/node": "26.6.12",
+    "phaser": "4.3.0",
+    "sharp": "0.35.6",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  },
+  "private": true,
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}
