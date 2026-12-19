@@ -29,12 +29,13 @@ const MARK: Record<Grade, () => { text: string; fill: string; color: string }> =
 };
 
 /** Stops every scene but the menu bar and plays the reveal (it loads reveal.json itself). */
-export function startReveal(game: Phaser.Game) {
+/** `from`: the line to go on from (a reveal a reload cut short, prefs.ts); a new reveal starts at its first line. */
+export function startReveal(game: Phaser.Game, from = 0) {
   for (const s of game.scene.getScenes(false)) {
     const key = s.sys.settings.key;
     if (key !== 'Hud' && (s.sys.isActive() || s.sys.isPaused())) game.scene.stop(key);
   }
-  game.scene.start('Reveal');
+  game.scene.start('Reveal', { from });
 }
 
 /** Solve in the menu bar: once the night is decided, straight to the reveal; else the Make your case window over `from`, paused. */

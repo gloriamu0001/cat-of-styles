@@ -146,6 +146,20 @@ export const DRAW: Record<string, Record<string, string>> = {
 };
 
 /** The intro film (Opening.ts plays it). */
+/**
+ * The intro's parts (Gloria, 19 Dec 2026: "the intro is very long, we need stops like reveal"): before each part's first
+ * line the film halts on its title with Continue. By line id; Opening turns them into places in the film.
+ */
+const t = (s: string): string => s; // marks an English key for the translation check (tools/strings.ts); the film translates it
+export const INTRO_PARTS: Record<string, string> = {
+  'intro-1a': t('The household'),
+  'intro-2b-1': t('Two who are away'),
+  'intro-2e': t('Every evening'),
+  'intro-4a': t('That night'),
+  'intro-5a': t('The morning after'),
+  'intro-7a': t('A visitor'),
+};
+
 export const INTRO: FilmSpec = {
   shots: SHOTS, draw: DRAW, people, enter: ENTER, inset: INSET, lead: LEAD, music: MUSIC, durations, plateFile, personFile,
   voiceFile: (cue) => (cue.id ? `voices/${cue.id}.mp3` : undefined), exists: has, url,

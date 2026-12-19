@@ -68,7 +68,7 @@ export const iphoneTip = (ua: string = navigator.userAgent, home: boolean = stan
 export function mountTurnScreen(): void {
   const p = document.querySelector<HTMLElement>('#turn p');
   if (!p) return;
-  const fill = () => { p.textContent = t('Turn your phone sideways'); p.style.fontFamily = fontFor(getLanguage()); };
+  const fill = () => { p.textContent = t('Turn your screen sideways'); p.style.fontFamily = fontFor(getLanguage()); };
   fill();
   matchMedia('(orientation: portrait)').addEventListener('change', fill);
 }

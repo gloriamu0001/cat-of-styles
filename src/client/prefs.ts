@@ -56,3 +56,22 @@ export function forgetFirstTime(key: string): void {
   used.delete(key);
   save(used);
 }
+
+/**
+ * Where an unfinished film stands (the intro or the reveal): the first line of the part on screen, kept while it plays
+ * (a phone can reload the page mid-film), so the title's Continue or See the reveal goes on from that part. None once
+ * the film is over or skipped.
+ */
+export type FilmName = 'intro' | 'reveal';
+const filmKey = (f: FilmName) => `cat-of-styles:${f}-at`;
+
+export function getFilmAt(f: FilmName): number | undefined {
+  try { const v = localStorage.getItem(filmKey(f)); return v === null ? undefined : Math.max(0, Number(v) || 0); } catch { return undefined; }
+}
+
+export function setFilmAt(f: FilmName, at: number | undefined): void {
+  try { if (at === undefined) localStorage.removeItem(filmKey(f)); else localStorage.setItem(filmKey(f), String(at)); } catch { /* no storage: a reload starts over */ }
+}
+
+/** The first line of the part that line `i` is in, given a film's stops (by place). */
+export const partStart = (stops: Record<number, string>, i: number): number => Math.max(0, ...Object.keys(stops).map(Number).filter((s) => s <= i));

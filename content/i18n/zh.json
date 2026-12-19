@@ -858,7 +858,7 @@
   "Tue 17 July, morning": "7月17日星期二，上午",
   "Tue 17 July, night": "7月17日星期二，夜里",
   "Tue 17 July, until supper": "7月17日星期二，晚饭以前",
-  "Turn your phone sideways": "请把手机横过来",
+  "Turn your screen sideways": "请把屏幕横过来",
   "Turned up from nowhere, calling himself a second cousin of Evie's. It was Evie who brought him here, you know. She had him to stay, she vouched for him, she put him next to the mater at dinner. Then she turned on him like a dog. Twenty years younger than the mater. Dash it, I can't haul him off to the police by the scruff of his neck.": "不知从哪儿冒出来的，自称是伊维的远房表哥。您知道吗，就是伊维把他领到这儿来的。是她留他住下，替他作保，吃饭时让他挨着母亲坐。后来她又翻了脸，对他就跟对条狗似的。他比母亲小二十岁。真见鬼，我总不能揪着他的领子，把他拖到警察局去吧。",
   "Twelve doses from the fifth. Count the nights, and remember Monday.": "从五号算起，一共十二剂。数数是第几个晚上，别忘了星期一。",
   "Twin of the case key": "和匣子上的钥匙是一对",
@@ -1006,5 +1006,12 @@
   "Not just now: let this finish first.": "现在还不行：等这边的事完了再说。",
   "{n} more": "还有 {n} 条",
   "{room} is open now.": "{room}现在可以进去了。",
-  "Not yet, mon chat. One link is still missing. Find it for me, and then we go.": "还不行，我的小猫。还差一环。替我把它找出来，然后我们再动身。"
+  "Not yet, mon chat. One link is still missing. Find it for me, and then we go.": "还不行，我的小猫。还差一环。替我把它找出来，然后我们再动身。",
+  "Watch again": "再看一遍",
+  "Start playing": "开始游戏",
+  "Two who are away": "不在家的两个人",
+  "Every evening": "每天晚上",
+  "That night": "那一夜",
+  "The morning after": "第二天早上",
+  "A visitor": "来客"
 }

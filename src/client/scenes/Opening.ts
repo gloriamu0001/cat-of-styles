@@ -1,7 +1,9 @@
 import * as Phaser from 'phaser';
 import type { Cue, PublicContent } from '../../shared/content.ts';
 import { HtmlFilm, lineId } from '../film/film.ts';
-import { INTRO } from '../film/shots.ts';
+import { INTRO, INTRO_PARTS } from '../film/shots.ts';
+import { partStart, setFilmAt } from '../prefs.ts';
+import { t } from '../i18n.ts';
 import { backdrop } from './Title.ts';
 
 /** The subtitle's speaker for a cue: the narrator cat, a named person, or nobody (titles, sounds). No portraits in the intro (Gloria). */
@@ -33,12 +35,18 @@ export class Opening extends Phaser.Scene {
   /** The film playing (the e2e scripts read its cue). */
   film?: HtmlFilm;
 
-  async create() {
+  async create(data?: { from?: number }) {
     const run = ++this.run;
     backdrop(this);
     const pub = this.registry.get('content') as PublicContent;
     const cues = pub.cues['intro:film'] ?? [];
-    const film = this.film = new HtmlFilm(cues.map((cue) => ({ id: lineId(cue), cue, speaker: speakerOf(pub, cue).name })), INTRO);
+    const lines = cues.map((cue) => ({ id: lineId(cue), cue, speaker: speakerOf(pub, cue).name }));
+    // The parts' stops, by place in the film; a reload goes on from the start of the part it was in.
+    const stops: Record<number, string> = {};
+    lines.forEach((l, i) => { if (INTRO_PARTS[l.id]) stops[i] = INTRO_PARTS[l.id]; });
+    const from = Math.min(Math.max(0, data?.from ?? 0), Math.max(0, lines.length - 1));
+    const film = this.film = new HtmlFilm(lines, { ...INTRO, stops });
+    film.onLine = (i) => setFilmAt('intro', partStart(stops, i));
     // A panel pausing the scene holds the film too; the scene going away takes the page with it.
     const pause = () => film.setPaused(true), resume = () => film.setPaused(false);
     this.events.on(Phaser.Scenes.Events.PAUSE, pause).on(Phaser.Scenes.Events.RESUME, resume);
@@ -47,7 +55,15 @@ export class Opening extends Phaser.Scene {
       this.events.off(Phaser.Scenes.Events.PAUSE, pause).off(Phaser.Scenes.Events.RESUME, resume);
       film.remove();
     });
-    const end = await film.play(); // ends at its last line or on Skip
-    if (run === this.run) this.scene.start('Room', { intro: (end === 'done' ? 'live' : 'skipped') satisfies IntroEnd }); // no act screen (round 9, D1)
+    const end = await film.play(from); // ends at its last line or on Skip
+    if (run !== this.run) return;
+    // At the end (Gloria, 19 Dec 2026): Watch again, or go on into the house. Skip goes straight on.
+    if (end === 'done' && (await film.choose(t('The Cat of Styles'), [t('Watch again'), t('Start playing')])) === 0) {
+      if (run === this.run) { setFilmAt('intro', 0); this.scene.restart({ from: 0 }); }
+      return;
+    }
+    if (run !== this.run) return;
+    setFilmAt('intro', undefined);
+    this.scene.start('Room', { intro: (end === 'done' ? 'live' : 'skipped') satisfies IntroEnd }); // no act screen (round 9, D1)
   }
 }
