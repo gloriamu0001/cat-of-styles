@@ -229,7 +229,11 @@ async function play(browser: Browser, run: Run) {
     await tap(await waitText('Title', 'New game'));
     log('New game');
     for (let i = 0; i < 300 && !(await on('Room')); i++) {
-      if (await on('Opening')) await tap(await pagePt(960, 400));
+      if (await on('Opening')) {
+        // The film's end: Watch again or Start playing (19 Dec 2026); the player goes on.
+        const go = page.locator('#film .ends.on .go.second');
+        if (await go.count()) await go.click(); else await tap(await pagePt(960, 400));
+      }
       else if (await on('Panel')) { await page.keyboard.press('Space'); keys.add('Space went on through the family tree in the opening'); } // the family tree plays its lines over the opening: a tap there picks a face
       await sleep(500);
     }

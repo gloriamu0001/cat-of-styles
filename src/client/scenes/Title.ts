@@ -5,7 +5,7 @@ import * as Phaser from 'phaser';
 import type { PublicContent } from '../../shared/content.ts';
 import { getState, newNight } from '../api.ts';
 import { has } from '../assets.ts';
-import { firstTime } from '../prefs.ts';
+import { firstTime, getFilmAt, setFilmAt } from '../prefs.ts';
 import { fontFor, getLanguage, t } from '../i18n.ts';
 import { unlockMusic } from '../music.ts';
 import { iphoneTip, unlockAudio } from '../platform.ts';
@@ -92,9 +92,12 @@ export class Title extends Phaser.Scene {
       void unlockAudio(); // first, inside the tap: an iPhone unlocks sound only in the same gesture
       unlockMusic();
       hud(this); // Settings' restart stops the menu bar, so every start launches it again
-      if (reveal) return startReveal(this.game);
-      if (!fresh) return play(this);
+      if (reveal) return startReveal(this.game, getFilmAt('reveal'));
+      // An intro a reload cut short goes on from its part (prefs.ts); otherwise Continue goes to the room.
+      const at = getFilmAt('intro');
+      if (!fresh) return at === undefined ? play(this) : this.scene.start('Opening', { from: at });
       await newNight();
+      setFilmAt('intro', 0);
       this.scene.start('Opening');
     };
     /** One centred row of buttons at y 640 (the smoke test taps there), one line under it (`ask`: the larger ivory question). */

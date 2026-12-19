@@ -99,6 +99,9 @@ if (!SKIP_ONLY) {
   for (let n = 0; ; n++) {
     const s = await now(page, STEP1);
     if (s.where === 'room' && s.steps) break;
+    // A part's stop waits for Continue, and the film's end for Start playing (19 Dec 2026).
+    if (s.where === 'film' && await page.locator('#film .go.on').count()) { await page.locator('#film .go.on').click(); continue; }
+    if (s.where === 'film' && await page.locator('#film .ends.on').count()) { await shoot(page, '97-end-choice'); await page.locator('#film .ends.on .go.second').click(); continue; }
     if (Date.now() - t0 > 600_000) { problems.push('the intro did not end in 10 minutes'); break; }
     // In the Room, the live line whose first page is on the page (its first 25 characters).
     const shownTexts = s.where === 'room' ? s.id.split(' | ') : [];
@@ -129,7 +132,15 @@ if (!SKIP_ONLY) {
 for (const when of ['film', 'live'] as const) {
   const page = await open();
   await newGame(page);
-  if (when === 'live') await page.waitForFunction(() => (window as any).__game.scene.getScene('Room')?.sys.isActive(), undefined, { timeout: 600_000 });
+  if (when === 'live') {
+    // Through the film's stops and its end choice (taps go on), to the live part in the Room.
+    for (let n = 0; n < 4000 && !(await page.evaluate(() => (window as any).__game.scene.getScene('Room')?.sys.isActive())); n++) {
+      if (await page.locator('#film .ends.on').count()) await page.locator('#film .ends.on .go.second').click();
+      else if (await page.locator('#film .go.on').count()) await page.locator('#film .go.on').click();
+      else await page.evaluate(() => (window as any).__game.scene.getScene('Opening')?.film?.next()); // a tap on the film only, never one that lands in the Room
+      await sleep(150);
+    }
+  }
   await sleep(when === 'film' ? 4000 : 4500);
   await page.keyboard.press('Enter'); // Skip's key
   const end = await endState(page, `skip in the ${when}`);

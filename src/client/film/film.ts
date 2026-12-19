@@ -89,7 +89,7 @@ const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const timeout = <T>(p: Promise<T>, ms: number) => Promise.race([p, new Promise<void>((ok) => setTimeout(ok, ms))]);
 
 const CSS = `
-#film{position:fixed;inset:0;z-index:4;background:#000;overflow:hidden;cursor:pointer;opacity:0;transition:opacity .4s;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+#film{position:fixed;inset:0;z-index:4;background:#000;overflow:hidden;cursor:pointer;opacity:0;transition:opacity .4s;touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none}
 #film.on{opacity:1}
 #film .stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden}
 #film .plate{position:absolute;inset:0;opacity:0;transform-origin:0 0}
@@ -119,6 +119,10 @@ const CSS = `
 #film .skip:hover,#film .skip:focus-visible{color:#f1e8d4}
 #film .go{position:absolute;left:50%;top:calc(50% + max(60px,120px*var(--k)));transform:translateX(-50%);min-width:44px;min-height:44px;padding:calc(max(8px,12px*var(--k))) calc(max(22px,40px*var(--k)));border:1.5px solid #b8924a;background:rgba(74,36,25,.92);color:#f1e8d4;font:500 max(17px,calc(24px*var(--k))) ${SERIF};cursor:pointer;pointer-events:auto;opacity:0;visibility:hidden;transition:opacity .6s}
 #film .go.on{opacity:1;visibility:visible}
+#film .ends{position:absolute;left:50%;top:calc(50% + max(60px,120px*var(--k)));transform:translateX(-50%);display:flex;gap:max(12px,calc(20px*var(--k)));opacity:0;visibility:hidden;transition:opacity .6s;pointer-events:auto}
+#film .ends.on{opacity:1;visibility:visible}
+#film .ends .go{position:static;transform:none;opacity:1;visibility:visible;white-space:nowrap}
+#film .ends .go.second{background:rgba(16,12,9,.75)}
 #film .go:hover,#film .go:focus-visible{background:#6b1f2a}
 #film .go:focus-visible{outline:2px solid #b8924a;outline-offset:3px}
 #film .skip:focus-visible{outline:2px solid #b8924a;outline-offset:2px}
@@ -148,6 +152,8 @@ export class HtmlFilm {
   private vignette = false;
   private paused = false;
   private closed = false;
+  /** The film reached its last line (not Skip): its end choice may still show. */
+  private finishedOk = false;
   private wake?: () => void; // ends the line on the page at once (a tap)
   private voiceEl?: HTMLAudioElement;
   private music?: HTMLAudioElement;
@@ -160,6 +166,10 @@ export class HtmlFilm {
   private off: (() => void)[] = [];
 
   private lines: FilmLine[];
+  /** Called as each line starts (the intro saves its place, so a reload goes on from that part). */
+  onLine?: (i: number) => void;
+  /** The last line that shows each picture: after it, the picture lets go of its files (an iPhone reloads a page that holds too much). */
+  private lastUse: Record<string, number> = {};
 
   private spec: FilmSpec;
 
@@ -172,7 +182,7 @@ export class HtmlFilm {
     root.lang = getLanguage();
     root.innerHTML = `<div class="stage"><div class="plates"></div><div class="veil vig"></div><div class="veil dark"></div></div>
       <div class="words"><div class="title"></div><div class="sub" aria-live="polite"><b></b><span></span></div><div class="measure"></div>
-      <button class="go" type="button"></button><button class="skip" type="button"></button></div>`;
+      <button class="go" type="button"></button><div class="ends"></div><button class="skip" type="button"></button></div>`;
     const $ = <T extends Element>(s: string) => root.querySelector(s) as T;
     this.stage = $('.stage'); this.sub = $('.sub'); this.title = $('.title'); this.measure = $('.measure');
     this.vig = $('.vig'); this.dark = $('.dark');
@@ -196,6 +206,8 @@ export class HtmlFilm {
     this.off.push(() => removeEventListener('keydown', keys, true), () => document.removeEventListener('visibilitychange', hidden), () => removeEventListener('resize', fit));
     // The pictures, made now but fetched only a few lines ahead.
     for (const n of new Set(Object.values(spec.shots).flatMap((s) => [s.plate, ...(s.beats ?? []).map((b) => b.pan).filter((p): p is string => !!p)]))) this.plates[n] = this.plate(n);
+    lines.forEach((_, j) => { const sh = this.shotOf(j); for (const n of [sh.plate, ...(sh.beats ?? []).map((b) => b.pan).filter((p): p is string => !!p)]) this.lastUse[n] = j; });
+    for (const el of Object.values(this.plates)) el.style.display = 'none'; // shown when their shot comes
     const INSET = spec.inset;
     if (INSET) {
       const inset = this.plate(INSET.name), host = this.plates[INSET.into];
@@ -262,6 +274,25 @@ export class HtmlFilm {
     }
     (this.root.querySelector('.plates') as HTMLElement).append(el);
     return el;
+  }
+
+  private show(name: string): void { this.plates[name].style.display = ''; }
+
+  /**
+   * After a cut has faded: every picture not on screen leaves the page's layers (display none), and one the film will
+   * not show again lets go of its files. Ten full pictures at a 6x zoom were enough to make an iPhone reload the page.
+   */
+  private sweep(keep: string[]): void {
+    setTimeout(() => {
+      if (this.closed) return;
+      for (const [name, el] of Object.entries(this.plates)) {
+        if (name === this.onPlate || keep.includes(name) || el.style.display === 'none') continue;
+        el.style.display = 'none';
+        if ((this.lastUse[name] ?? -1) >= this.index) continue;
+        el.querySelectorAll<HTMLImageElement>('img[src]').forEach((img) => { img.dataset.src = img.src; img.removeAttribute('src'); });
+        delete this.ready[name];
+      }
+    }, FADE + 300);
   }
 
   /** Fetches a picture (with the close view laid in it, and a pan's second picture) and waits until it can be drawn. */
@@ -374,6 +405,7 @@ export class HtmlFilm {
   /** 5d: the camera turns from one picture to the next, one glide across both, the second fading in on the way. */
   private pan(name: string, b: Beat, ms: number): void {
     const next = this.plates[b.pan!];
+    this.show(b.pan!);
     this.shoot(name, null, this.cam[name], b.to, ms / 1000);
     this.shoot(b.pan!, null, b.from!, b.land, ms / 1000);
     this.plates[name].animate([{ opacity: 1 }, { opacity: 1, offset: 0.3 }, { opacity: 0, offset: 0.7 }, { opacity: 0 }], { duration: ms, fill: 'forwards' });
@@ -461,7 +493,7 @@ export class HtmlFilm {
   play(start = 0): Promise<'done' | 'closed'> {
     return new Promise((resolve) => {
       this.finish = resolve;
-      void this.run(start).then(() => { if (!this.closed) { this.closed = true; resolve('done'); } });
+      void this.run(start).then(() => { if (!this.closed) { this.closed = true; this.finishedOk = true; resolve('done'); } });
     });
   }
 
@@ -482,6 +514,7 @@ export class HtmlFilm {
     if (this.closed) return;
     for (let i = start; i < lines.length && !this.closed; i++) {
       this.index = i;
+      this.onLine?.(i);
       for (let k = 1; k <= AHEAD; k++) void this.load(i + k);
       const got = (await timeout(this.load(i), LATE_MS)) || {};
       if (this.closed) break;
@@ -541,6 +574,25 @@ export class HtmlFilm {
     this.go.classList.remove('on');
     this.title.style.opacity = '0';
   }
+  /** At the end: a title and a row of buttons (Watch again, go on), both already translated; resolves with the button's place. */
+  async choose(title: string, labels: string[]): Promise<number> {
+    if (this.closed && !this.finishedOk) return -1;
+    this.sub.style.opacity = '0';
+    (this.root.querySelector('.skip') as HTMLElement).style.visibility = 'hidden';
+    this.title.textContent = title; this.title.style.opacity = '1';
+    const row = this.root.querySelector('.ends') as HTMLDivElement;
+    row.replaceChildren();
+    return new Promise<number>((ok) => {
+      labels.forEach((label, k) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = k === 0 ? 'go' : 'go second'; b.textContent = label;
+        b.addEventListener('click', (e) => { e.stopPropagation(); row.classList.remove('on'); ok(k); });
+        row.append(b);
+      });
+      row.classList.add('on');
+      (row.firstElementChild as HTMLButtonElement | null)?.focus({ preventScroll: true });
+    });
+  }
   private fadeAmbience(ms: number): void {
     const a = this.ambience;
     if (!a) return;
@@ -564,12 +616,15 @@ export class HtmlFilm {
       let start: Pose = this.live(shot.plate) ?? this.cam[shot.plate] ?? shot.to;
       if (this.onPlate !== shot.plate) {
         if (this.onPlate) this.plates[this.onPlate].animate([{ opacity: 1 }, { opacity: 0 }], { duration: FADE, fill: 'forwards' });
+        this.show(shot.plate);
         this.plates[shot.plate].animate([{ opacity: 0 }, { opacity: 1 }], { duration: i === 0 ? 1200 : FADE, fill: 'forwards' });
         this.veil(this.dark, 0, FADE);
         start = shot.to; // a cut to another picture lands on its shot, still
         this.plates[shot.plate].querySelectorAll<HTMLElement>('.draw').forEach((d) => { d.getAnimations().forEach((x) => { if (!(x instanceof CSSAnimation)) x.cancel(); }); d.style.opacity = '0'; });
         this.onPlate = shot.plate;
       }
+      this.show(shot.plate);
+      this.sweep([shot.plate, ...(shot.beats ?? []).map((b) => b.pan).filter((p): p is string => !!p)]);
       const moved = this.shoot(shot.plate, start, shot.to, shot.push, groupSecs);
       this.light(shot.plate, shot.spot, moved * 1000);
       const el = this.plates[shot.plate];

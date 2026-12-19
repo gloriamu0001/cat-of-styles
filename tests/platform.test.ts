@@ -81,7 +81,7 @@ describe('platform', () => {
   it('index.html: viewport, open to search engines, manifest, home-screen tags and the turn screen', () => {
     const html = readFileSync('index.html', 'utf8');
     for (const s of ['viewport-fit=cover', '<meta name="description" content="', '<link rel="manifest" href="/manifest.webmanifest">',
-      'apple-mobile-web-app-capable', 'touch-action: none', '<div id="turn">', 'Turn your phone sideways',
+      'apple-mobile-web-app-capable', 'touch-action: none', '<div id="turn">', 'Turn your screen sideways',
       '@media (orientation: portrait) and (hover: none)', 'mountTurnScreen()']) expect(html, s).toContain(s);
   });
 
