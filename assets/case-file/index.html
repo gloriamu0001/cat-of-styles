@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Cat of Styles · the case file</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A short murder mystery you play in your browser. You are Crumpet, the house cat at Styles Court in July 1917. Lead Poirot to what you saw, heard and smelled, then help him name the killer.">
+<meta property="og:title" content="The Cat of Styles">
+<meta property="og:description" content="Someone poisoned the lady of the house. Only the cat was awake. A free murder mystery you play in your browser.">
+<meta name="theme-color" content="#1d1a17">
+<link rel="icon" href="../icons/icon.svg">
+<style>
+/* Fonts: SIL Open Font License (../fonts/LICENSE-*.txt). No outside fonts, scripts or trackers on this page. */
+@font-face { font-family: "Bodoni Moda"; font-weight: 400 600; font-display: swap; src: url(../fonts/bodoni-moda-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Bodoni Moda"; font-style: italic; font-weight: 400 600; font-display: swap; src: url(../fonts/bodoni-moda-latin-500-italic.woff2) format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-weight: 300 500; font-display: swap; src: url(../fonts/source-serif-4-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-style: italic; font-weight: 300 500; font-display: swap; src: url(../fonts/source-serif-4-latin-400-italic.woff2) format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-weight: 600 800; font-display: swap; src: url(../fonts/source-serif-4-latin-600-normal.woff2) format("woff2"); }
+
+:root {
+  --paper: #f3e7cf; --paper2: #ead9b8; --ink: #2b2521; --red: #7a2e34; --gold: #c9a464; --green: #1f3b2d; --night: #1d1a17;
+  --paw: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24'%3E%3Cg fill='%23e07b39' stroke='%232b2521' stroke-width='1'%3E%3Cellipse cx='12' cy='16' rx='5' ry='4.2'/%3E%3Cellipse cx='5.5' cy='10' rx='2.2' ry='2.8'/%3E%3Cellipse cx='9.5' cy='6' rx='2.2' ry='2.8'/%3E%3Cellipse cx='14.5' cy='6' rx='2.2' ry='2.8'/%3E%3Cellipse cx='18.5' cy='10' rx='2.2' ry='2.8'/%3E%3C/g%3E%3C/svg%3E") 16 16;
+  --paw-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24'%3E%3Cg fill='%237a2e34' stroke='%232b2521' stroke-width='1'%3E%3Cellipse cx='12' cy='16' rx='5' ry='4.2'/%3E%3Cellipse cx='5.5' cy='10' rx='2.2' ry='2.8'/%3E%3Cellipse cx='9.5' cy='6' rx='2.2' ry='2.8'/%3E%3Cellipse cx='14.5' cy='6' rx='2.2' ry='2.8'/%3E%3Cellipse cx='18.5' cy='10' rx='2.2' ry='2.8'/%3E%3C/g%3E%3C/svg%3E") 16 16;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 19px/1.6 "Source Serif 4", Georgia, serif; cursor: var(--paw), auto; overflow-x: hidden; }
+body:active { cursor: var(--paw-down), auto; }
+a, button, .suspect, #stage { cursor: var(--paw), pointer; }
+h1, h2, h3 { font-family: "Bodoni Moda", Georgia, serif; font-weight: 500; line-height: 1.1; margin: 0; }
+h2 { font-size: clamp(34px, 5vw, 52px); text-align: center; }
+.kick { font: 600 13px "Source Serif 4"; letter-spacing: .3em; text-transform: uppercase; color: var(--red); text-align: center; margin-bottom: 10px; }
+.sub { text-align: center; max-width: 640px; margin: 14px auto 0; color: #5a4d42; }
+section { padding: 90px 24px; }
+.wrap { max-width: 1120px; margin: 0 auto; }
+.rule { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 20px auto; color: var(--gold); }
+.rule::before, .rule::after { content: ""; width: 80px; height: 1px; background: currentColor; }
+.rule svg { width: 18px; height: 18px; fill: currentColor; }
+.btn { display: inline-block; background: var(--red); color: var(--paper); font: 600 18px "Source Serif 4"; letter-spacing: .08em; padding: 14px 34px; border-radius: 3px; text-decoration: none; box-shadow: 0 0 0 1px var(--gold) inset, 0 8px 22px rgba(0,0,0,.35); transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translateY(-2px) rotate(-1deg); box-shadow: 0 0 0 1px var(--gold) inset, 0 12px 26px rgba(0,0,0,.45); }
+.btn.ghost { background: transparent; color: var(--ink); box-shadow: 0 0 0 1px var(--ink) inset; }
+
+/* Paw prints left by the pointer */
+.trail { position: fixed; width: 18px; height: 18px; pointer-events: none; z-index: 50; opacity: .5; animation: fade 1.6s forwards; }
+.trail svg { width: 100%; height: 100%; fill: #b5793f; }
+@keyframes fade { to { opacity: 0; transform: var(--r) scale(.7); } }
+
+/* 1. The hall: Crumpet walks to where you click */
+#hero { position: relative; background: var(--night); padding: 0; }
+#stage { position: relative; width: 100%; aspect-ratio: 2 / 1; max-height: 92vh; overflow: hidden; background: url(../images/room/A01.webp) center 62% / cover; user-select: none; -webkit-user-select: none; }
+#stage::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,16,12,0) 0%, rgba(20,16,12,.15) 38%, rgba(20,16,12,.78) 62%, rgba(20,16,12,.88) 100%), linear-gradient(0deg, rgba(20,16,12,.35), rgba(20,16,12,0) 30%); }
+#frame { position: absolute; inset: 1.2%; border: 1.5px solid rgba(232,212,170,.55); outline: 1px solid rgba(232,212,170,.25); outline-offset: 5px; pointer-events: none; }
+#title { position: absolute; right: 5.5%; top: 17%; width: 40%; text-align: center; color: var(--paper); }
+#title .kick { color: #d9b87a; font-size: clamp(9px, 1.2vw, 15px); }
+#title h1 { font-size: clamp(36px, 6.6vw, 92px); margin: 1.2vw 0 .4vw; text-shadow: 0 2px 14px rgba(0,0,0,.5); }
+#title .rule { margin: 1.4vw auto; } #title .rule::before, #title .rule::after { background: #d9b87a; }
+#title p { margin: 0; font-size: clamp(13px, 1.8vw, 24px); line-height: 1.4; color: #efe2c6; }
+#title .btn { margin-top: 2.2vw; font-size: clamp(12px, 1.5vw, 19px); padding: .9vw 2.4vw; }
+#cat { position: absolute; left: 0; top: 0; background-repeat: no-repeat; transform-origin: 0 0; pointer-events: auto; will-change: transform; }
+#bubble { position: absolute; background: var(--paper); color: var(--ink); font: italic 500 clamp(14px, 1.9vw, 24px) "Bodoni Moda"; padding: .5em 1em; border-radius: 1em; opacity: 0; transition: opacity .2s; pointer-events: none; white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,.35); }
+#bubble::after { content: ""; position: absolute; left: 24px; bottom: -9px; border: 9px solid transparent; border-top-color: var(--paper); border-bottom: 0; }
+#hint { position: absolute; left: 3%; bottom: 3.5%; color: rgba(243,231,207,.75); font: italic 400 clamp(11px, 1.3vw, 16px) "Source Serif 4"; pointer-events: none; transition: opacity .6s; }
+#sound { position: absolute; right: 3%; bottom: 4%; background: rgba(29,26,23,.7); color: var(--paper); border: 1px solid rgba(232,212,170,.5); border-radius: 20px; font: 400 14px "Source Serif 4"; padding: 6px 14px; }
+
+/* 2. How it plays: four case notes pinned to a board */
+#how { background: var(--paper); }
+.notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 30px; margin-top: 54px; }
+.note { position: relative; background: #fbf4e4; padding: 34px 26px 26px; box-shadow: 0 1px 0 #d8c6a2, 0 10px 24px rgba(60,40,20,.14); transform: rotate(var(--tilt)); transition: transform .25s; }
+.note:hover { transform: rotate(0) translateY(-6px) scale(1.03); }
+.note::before { content: ""; position: absolute; top: -9px; left: 50%; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #c7525a, var(--red) 60%, #4a1a1e); box-shadow: 0 3px 4px rgba(0,0,0,.3); }
+.note h3 { font-size: 27px; margin-bottom: 10px; }
+.note p { margin: 0; font-size: 17px; color: #4a3f37; }
+.note .pic { height: 120px; margin: -10px -6px 16px; background: center / contain no-repeat; }
+
+/* 3. The line-up */
+#lineup { background: var(--green); color: var(--paper); position: relative; overflow: hidden; }
+#lineup .kick { color: #d9b87a; } #lineup .sub { color: #d8ccb2; }
+.board { position: relative; margin: 50px auto 0; padding: 30px 10px 0; background:
+  repeating-linear-gradient(0deg, transparent 0 39px, rgba(243,231,207,.18) 39px 40px), #24453a; border-top: 2px solid rgba(243,231,207,.3); }
+.board .ft { position: absolute; left: 6px; font: 600 11px "Source Serif 4"; color: rgba(243,231,207,.45); }
+.row { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 2px; position: relative; }
+.suspect { position: relative; width: 104px; text-align: center; padding-bottom: 12px; display: flex; flex-direction: column; align-items: center; border: 0; background: none; color: inherit; font: inherit; }
+.suspect img { width: 92px; height: 92px; object-fit: cover; object-position: 50% 15%; border-radius: 50%; border: 3px solid var(--gold); box-shadow: 0 0 0 3px var(--red), 0 0 0 4px var(--gold), 0 8px 18px rgba(0,0,0,.4); background: var(--paper); transition: transform .2s; filter: sepia(.2); }
+.suspect:hover img, .suspect.on img { transform: translateY(-8px) rotate(-3deg) scale(1.08); filter: none; }
+.suspect .nm { display: block; margin-top: 8px; font: 600 14px "Source Serif 4"; line-height: 1.2; }
+.suspect .rl { display: block; font: italic 400 13px "Source Serif 4"; color: #cdbf9f; }
+.plate { display: inline-block; margin-top: auto; position: relative; top: 6px; background: var(--night); color: var(--paper); font: 600 11px monospace; padding: 1px 6px; letter-spacing: .1em; }
+#quote { max-width: 760px; min-height: 120px; margin: 34px auto 0; text-align: center; font: italic 400 clamp(19px, 2.4vw, 26px)/1.45 "Bodoni Moda"; color: var(--paper); transition: opacity .25s; }
+#quote small { display: block; margin-top: 10px; font: 600 13px "Source Serif 4"; letter-spacing: .25em; text-transform: uppercase; color: #d9b87a; font-style: normal; }
+
+/* 4. The magnifying glass over a mirror-written blotter */
+#blotter { background: var(--paper2); }
+#sheet { position: relative; max-width: 860px; margin: 46px auto 0; height: 300px; background: #e4d2ae; border-radius: 4px; box-shadow: inset 0 0 60px rgba(120,80,40,.25), 0 14px 30px rgba(60,40,20,.2); overflow: hidden; touch-action: none; }
+#sheet .ink { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 30px 60px; font: italic 500 clamp(22px, 3.2vw, 36px)/1.45 "Bodoni Moda"; color: rgba(43,37,33,.55); }
+#sheet .mirror { transform: scaleX(-1); filter: blur(2.2px); opacity: .7; }
+#sheet .clear { color: var(--ink); clip-path: circle(0 at 50% 50%); background: #f0e3c6; }
+#lens { position: absolute; width: 230px; height: 230px; margin: -115px 0 0 -115px; border-radius: 50%; border: 8px solid #5b4630; box-shadow: 0 0 0 2px var(--gold), 0 12px 24px rgba(0,0,0,.35), inset 0 0 22px rgba(255,255,255,.5); pointer-events: none; left: 50%; top: 50%; }
+#lens::after { content: ""; position: absolute; width: 16px; height: 90px; background: linear-gradient(90deg, #3d2c1c, #6b5136, #3d2c1c); right: -48px; bottom: -86px; transform: rotate(-45deg); border-radius: 6px; }
+
+/* 5. Pictures from the game */
+#shots .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; margin-top: 50px; }
+figure { margin: 0; background: #fbf4e4; padding: 12px 12px 6px; box-shadow: 0 10px 24px rgba(60,40,20,.15); transform: rotate(var(--tilt)); transition: transform .25s; }
+figure:hover { transform: rotate(0) scale(1.03); z-index: 2; position: relative; }
+figure img { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; }
+figcaption { font: italic 400 16px "Source Serif 4"; text-align: center; padding: 8px 4px; color: #4a3f37; }
+
+/* 6. Finale */
+#end { background: var(--night); color: var(--paper); text-align: center; position: relative; overflow: hidden; }
+#end h2 { margin-bottom: 8px; }
+#end .sleepy { width: 248px; height: 138px; margin: 26px auto 10px; background: url(../images/character/crumpet-anim/sleep.webp) 0 0 no-repeat; animation: snooze 1.33s steps(16) infinite; }
+@keyframes snooze { to { background-position: -3968px 0; } }
+#end .fine { max-width: 760px; margin: 50px auto 0; font-size: 14px; line-height: 1.6; color: #b9ad94; }
+#end a { color: #e6cf9d; }
+.zzz { position: absolute; font: italic 500 22px "Bodoni Moda"; color: #d9b87a; opacity: 0; animation: zz 3s infinite; }
+@keyframes zz { 0% { opacity: 0; transform: translate(0, 0); } 30% { opacity: .9; } 100% { opacity: 0; transform: translate(30px, -60px); } }
+
+@media (max-width: 700px) {
+  section { padding: 64px 18px; }
+  #stage { aspect-ratio: 4 / 3; background-position: 30% 62%; }
+  #title { width: 64%; right: 3%; top: 12%; }
+  #title p { display: none; }
+  .suspect { width: 84px; } .suspect img { width: 72px; height: 72px; }
+}
+@media (prefers-reduced-motion: reduce) { .trail { display: none; } * { animation-duration: .01s !important; transition: none !important; } }
+</style>
+</head>
+<body>
+
+<section id="hero">
+  <div id="stage" role="img" aria-label="Crumpet the ginger cat in the hall at Styles Court. Click the floor and Crumpet walks there; click Crumpet to hear a meow.">
+    <div id="prints"></div>
+    <div id="cat"></div>
+    <div id="bubble">Mrrp?</div>
+    <div id="title">
+      <div class="kick">Styles Court · Essex · July 1917</div>
+      <h1>The Cat<br>of Styles</h1>
+      <div class="rule"><svg viewBox="0 0 24 24"><use href="#pawshape"/></svg></div>
+      <p>Someone poisoned the lady of the house.<br>Only the cat was awake.</p>
+      <a class="btn" href="../">▶ PLAY IN YOUR BROWSER</a>
+    </div>
+    <div id="hint">Click the floor and Crumpet goes there. Click Crumpet to meow.</div>
+    <button id="sound" aria-pressed="true">🔊 Sound on</button>
+    <div id="frame"></div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="kick">How the case works</div>
+    <h2>You are the only witness. You are a cat.</h2>
+    <p class="sub">A short mystery after Agatha Christie's first novel, <i>The Mysterious Affair at Styles</i> (1920). Free, no download, no account, in English, Nederlands and 中文.</p>
+    <div class="notes">
+      <div class="note" style="--tilt:-1.5deg"><div class="pic" style="background-image:url(../images/character/crumpet.webp)"></div><h3>Go anywhere</h3><p>Crumpet slips under beds, sniffs the boots and overhears what people say when they think they're alone. A cat can read. A cat cannot ask.</p></div>
+      <div class="note" style="--tilt:1.2deg"><div class="pic" style="background-image:url(../images/figure/poirot.webp)"></div><h3>Poirot does the rest</h3><p>Meow, and the little Belgian comes. He asks the questions, opens what paws can't, and tells you what he makes of it.</p></div>
+      <div class="note" style="--tilt:-.8deg"><div class="pic" style="background-image:url(../images/film/intro-notebook.webp);background-size:cover"></div><h3>Nothing before you find it</h3><p>The notebook, the map and the hints only ever show what you've found yourself. Its timeline marks in red where two stories can't both be true.</p></div>
+      <div class="note" style="--tilt:1.6deg"><div class="pic" style="background-image:url(../images/portrait/poirot.webp);background-size:cover;background-position:50% 20%"></div><h3>Then you solve it</h3><p>Before the reveal you make your case: who, how and why. Poirot says how close you came, then shows how it all fits.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="lineup">
+  <div class="wrap">
+    <div class="kick">The household</div>
+    <h2>Everyone at Styles has something to hide</h2>
+    <p class="sub">Point at a face to hear them say good morning to Poirot. (They're all very polite. One of them is lying.)</p>
+    <div class="board">
+      <span class="ft" style="top:30px">6 ft</span><span class="ft" style="top:110px">5 ft</span><span class="ft" style="top:190px">4 ft</span>
+      <div class="row" id="row"></div>
+    </div>
+    <div id="quote" aria-live="polite">&nbsp;</div>
+  </div>
+</section>
+
+<section id="blotter">
+  <div class="wrap">
+    <div class="kick">A detective's tool</div>
+    <h2>Look closer, mon chat</h2>
+    <p class="sub">Somebody blotted a letter here, and the blotter kept the words back to front. Move the glass over it.</p>
+    <div id="sheet">
+      <div class="ink mirror">Order and method, mon chat. The little grey cells, and a very good nose.</div>
+      <div class="ink clear" id="clear">Order and method, mon chat. The little grey cells, and a very good nose.</div>
+      <div id="lens"></div>
+    </div>
+  </div>
+</section>
+
+<section id="shots">
+  <div class="wrap">
+    <div class="kick">From the case</div>
+    <h2>Pictures from the game</h2>
+    <div class="grid">
+      <figure style="--tilt:-1deg"><img src="shots/shot-hall.webp" alt="Poirot, called by the cat's meow, arrives in the hall to talk to John"><figcaption>Meow, and Poirot comes running.</figcaption></figure>
+      <figure style="--tilt:1deg"><img src="shots/shot-opening.webp" alt="The opening: an empty bed at night and a door ajar"><figcaption>The night it happened.</figcaption></figure>
+      <figure style="--tilt:.6deg"><img src="shots/shot-talk.webp" alt="Dorcas the parlourmaid tells Poirot about the sleeping powders"><figcaption>Everyone talks in front of a cat.</figcaption></figure>
+      <figure style="--tilt:-.7deg"><img src="shots/shot-notebook.webp" alt="The notebook's evidence page: pictures of every clue found so far"><figcaption>The notebook keeps what you find.</figcaption></figure>
+      <figure style="--tilt:1.2deg"><img src="shots/shot-map.webp" alt="The map of Styles Court, both floors at once"><figcaption>Both floors of Styles Court.</figcaption></figure>
+      <figure style="--tilt:-1.3deg"><img src="../images/film/intro-poirot-crouch.webp" alt="Poirot bends down to meet Crumpet the cat"><figcaption>Partners.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="end">
+  <div class="wrap">
+    <h2>Crumpet is waiting</h2>
+    <p class="sub" style="color:#d8ccb2">The house is quiet. The cocoa is cold. Someone at Styles hopes nobody noticed the cat.</p>
+    <div style="position:relative;width:248px;margin:0 auto"><div class="sleepy"></div><span class="zzz" style="right:10px;top:20px">z</span><span class="zzz" style="right:-6px;top:6px;animation-delay:1s">z</span><span class="zzz" style="right:-22px;top:-8px;animation-delay:2s">Z</span></div>
+    <a class="btn" href="../">▶ WAKE CRUMPET AND PLAY</a>
+    <p style="margin-top:22px"><a href="https://github.com/gloriamu0001/cat-of-styles">The code on GitHub</a></p>
+    <p class="fine">An unofficial fan game. Not affiliated with, endorsed by or connected to Agatha Christie Limited or the Christie estate; "Agatha Christie" and "Poirot" are trademarks of their owners, used only to name the novel and its detective. Pictures and voices were made with AI tools and directed by the author. This page and the game collect no data: no cookies, no analytics, no outside scripts or fonts. Meow: kerzoven (CC0).</p>
+  </div>
+</section>
+
+<svg width="0" height="0" style="position:absolute"><defs><g id="pawshape"><ellipse cx="12" cy="16" rx="5" ry="4.2"/><ellipse cx="5.5" cy="10" rx="2.2" ry="2.8"/><ellipse cx="9.5" cy="6" rx="2.2" ry="2.8"/><ellipse cx="14.5" cy="6" rx="2.2" ry="2.8"/><ellipse cx="18.5" cy="10" rx="2.2" ry="2.8"/></g></defs></svg>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const paw = '<svg viewBox="0 0 24 24"><use href="#pawshape"/></svg>';
+  let soundOn = true;
+  const play = (src, vol = 1) => { if (!soundOn) return; const a = new Audio(src); a.volume = vol; a.play().catch(() => {}); return a; };
+
+  // Paw prints follow the pointer (fine pointers only).
+  if (!reduce && matchMedia('(pointer: fine)').matches) {
+    let lx = 0, ly = 0, left = false;
+    addEventListener('pointermove', (e) => {
+      const dx = e.clientX - lx, dy = e.clientY - ly;
+      if (dx * dx + dy * dy < 1600) return;
+      const ang = Math.atan2(dy, dx) * 180 / Math.PI + 90; left = !left;
+      const ox = Math.cos((ang) * Math.PI / 180) * (left ? 7 : -7), oy = Math.sin(ang * Math.PI / 180) * (left ? 7 : -7);
+      lx = e.clientX; ly = e.clientY;
+      const d = document.createElement('div'); d.className = 'trail'; d.innerHTML = paw;
+      d.style.left = (e.clientX - 9 + ox) + 'px'; d.style.top = (e.clientY - 9 + oy) + 'px';
+      d.style.setProperty('--r', `rotate(${ang}deg)`); d.style.transform = `rotate(${ang}deg)`;
+      document.body.appendChild(d); setTimeout(() => d.remove(), 1700);
+    }, { passive: true });
+  }
+
+  // The hall: a sprite of Crumpet walks to the clicked point, sits, meows when clicked.
+  const S = {
+    walk: { f: 13, w: 226, h: 220, src: '../images/character/crumpet-anim/walk.webp' },
+    idle: { f: 13, w: 211, h: 221, src: '../images/character/crumpet-anim/idle.webp' },
+    meow: { f: 14, w: 209, h: 213, src: '../images/character/crumpet-anim/meow.webp' },
+  };
+  Object.values(S).forEach((s) => { const i = new Image(); i.src = s.src; });
+  const stage = document.getElementById('stage'), cat = document.getElementById('cat'), bub = document.getElementById('bubble'), hint = document.getElementById('hint');
+  const st = { x: -0.2, y: 0.94, tx: 0.27, ty: 0.94, face: 1, mode: 'walk', t0: performance.now(), meowAt: -1 };
+  const floorTop = 0.62, floorBot = 0.96, LINES = ['Mrrp?', 'Mrrow!', 'Prrt.', 'Meow?', 'Mew.'];
+  stage.addEventListener('click', (e) => {
+    if (e.target.closest('a, button')) return;
+    const r = stage.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    const cr = cat.getBoundingClientRect();
+    if (e.clientX >= cr.left && e.clientX <= cr.right && e.clientY >= cr.top && e.clientY <= cr.bottom) { meow(); return; }
+    st.tx = Math.min(0.97, Math.max(0.03, x)); st.ty = Math.min(floorBot, Math.max(floorTop, y)); st.mode = 'walk';
+    hint.style.opacity = 0;
+  });
+  function meow() {
+    st.mode = 'meow'; st.meowAt = performance.now(); st.tx = st.x; st.ty = st.y;
+    bub.textContent = LINES[Math.floor(Math.random() * LINES.length)]; play('../sounds/meow.mp3', .8); hint.style.opacity = 0;
+  }
+  let last = performance.now();
+  function frame(now) {
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    const r = stage.getBoundingClientRect(), W = r.width, H = r.height;
+    const depth = 0.55 + 0.6 * (st.y - floorTop) / (floorBot - floorTop); // smaller further back
+    const k = (H / 640) * 0.72 * depth;
+    if (st.mode === 'walk') {
+      const dx = (st.tx - st.x) * W, dy = (st.ty - st.y) * H, d = Math.hypot(dx, dy), v = 230 * k * dt * 1.1;
+      if (Math.abs(dx) > 2) st.face = dx > 0 ? 1 : -1;
+      if (d <= v) { st.x = st.tx; st.y = st.ty; st.mode = 'idle'; }
+      else { st.x += dx / d * v / W; st.y += dy / d * v / H; }
+    }
+    if (st.mode === 'meow' && now - st.meowAt > 14 / 12 * 1000) st.mode = 'idle';
+    const s = S[st.mode], i = Math.floor((st.mode === 'meow' ? now - st.meowAt : now) / 1000 * 12) % s.f;
+    cat.style.width = s.w + 'px'; cat.style.height = s.h + 'px';
+    if (cat.dataset.src !== s.src) { cat.style.backgroundImage = `url(${s.src})`; cat.dataset.src = s.src; }
+    cat.style.backgroundPosition = `${-i * s.w}px 0`;
+    const px = st.x * W, py = st.y * H; // feet, centre
+    const left = px - s.w * k / 2, top = py - s.h * k;
+    cat.style.transform = st.face > 0 ? `translate(${left}px, ${top}px) scale(${k})` : `translate(${left + s.w * k}px, ${top}px) scale(${-k}, ${k})`;
+    const showB = st.mode === 'meow' || (now - st.meowAt < 1800 && st.meowAt > 0);
+    bub.style.opacity = showB ? 1 : 0; bub.style.left = (px + 20 * k) + 'px'; bub.style.top = (top - 46) + 'px';
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+  const sb = document.getElementById('sound');
+  sb.addEventListener('click', () => { soundOn = !soundOn; sb.textContent = soundOn ? '🔊 Sound on' : '🔇 Sound off'; sb.setAttribute('aria-pressed', soundOn); });
+
+  // The line-up: each face says its first line to Poirot.
+  const P = [
+    ['poirot', 'Hercule Poirot', 'detective', 'PO1', 'Ah. A witness who goes everywhere and says nothing. You and I, mon chat, will work together.'],
+    ['alfred', 'Alfred Inglethorp', 'second husband', 'AL1', 'Monsieur Poirot. My poor Emily. Such a noble character. Ask me anything. I have nothing to hide.'],
+    ['evie', 'Evelyn Howard', 'companion', 'EH1', "Poirot. Heard of you. Came the moment I got John's wire. Emily. Poor old Emily."],
+    ['john', 'John Cavendish', 'elder stepson', 'JC8', "I won't pretend I'm not hard up. Farming doesn't pay, and the mater held the purse strings."],
+    ['mary', 'Mary Cavendish', "John's wife", 'MC1', "Monsieur Poirot. I'm glad you've come. We are all thinking so much and saying so little."],
+    ['lawrence', 'Lawrence Cavendish', 'younger stepson', 'LC4', 'I qualified as a doctor once. I gave it up. I write verse now. Nobody reads it.'],
+    ['cynthia', 'Cynthia Murdoch', 'protégée', 'CM1', "Oh, Monsieur Poirot! Aunt Emily was so pleased when you came to the village. I can't believe any of it."],
+    ['bauerstein', 'Dr Bauerstein', 'poisons expert', 'DB1', 'Monsieur Poirot. I am glad someone with sense is here.'],
+    ['dorcas', 'Dorcas', 'parlourmaid', 'DO1', 'Oh, sir. Ten years I was with the mistress. Anything you need, sir. Anything.'],
+    ['manning', 'Manning', 'gardener', 'MA1', "Mornin', sir. Bad business. Bad business."],
+  ];
+  const row = document.getElementById('row'), quote = document.getElementById('quote');
+  let voice;
+  P.forEach(([id, name, role, line, text], n) => {
+    const b = document.createElement('button'); b.className = 'suspect';
+    b.innerHTML = `<img src="../images/portrait/${id}.webp" alt=""><span class="nm">${name}</span><span class="rl">${role}</span><span class="plate">STYLES ${String(n + 1).padStart(2, '0')}</span>`;
+    const say = () => {
+      document.querySelectorAll('.suspect.on').forEach((o) => o.classList.remove('on')); b.classList.add('on');
+      quote.style.opacity = 0;
+      setTimeout(() => { quote.innerHTML = `“${text}”<small>${name}</small>`; quote.style.opacity = 1; }, 150);
+      if (voice) voice.pause(); voice = play(`../voices/${line}.mp3`, .9);
+    };
+    b.addEventListener('mouseenter', () => { if (matchMedia('(pointer: fine)').matches) say(); });
+    b.addEventListener('click', say);
+    row.appendChild(b);
+  });
+
+  // The blotter: the glass shows the words the right way round.
+  const sheet = document.getElementById('sheet'), lens = document.getElementById('lens'), clear = document.getElementById('clear');
+  const moveLens = (x, y) => { lens.style.left = x + 'px'; lens.style.top = y + 'px'; clear.style.clipPath = `circle(107px at ${x}px ${y}px)`; };
+  sheet.addEventListener('pointermove', (e) => { const r = sheet.getBoundingClientRect(); moveLens(e.clientX - r.left, e.clientY - r.top); });
+  sheet.addEventListener('pointerdown', (e) => { const r = sheet.getBoundingClientRect(); moveLens(e.clientX - r.left, e.clientY - r.top); });
+  // Before anyone touches it, the glass drifts slowly across, as a hint.
+  let touched = false; sheet.addEventListener('pointerenter', () => { touched = true; }, { once: true });
+  (function drift(t) { if (touched) return; const r = sheet.getBoundingClientRect(); moveLens(r.width * (0.5 + 0.3 * Math.sin(t / 1800)), r.height * (0.5 + 0.18 * Math.sin(t / 900))); requestAnimationFrame(drift); })(0);
+})();
+</script>
+</body>
+</html>
