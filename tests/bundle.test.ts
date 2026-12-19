@@ -7,8 +7,10 @@ import { loadContent } from '../src/shared/validate.ts';
 import { normalise, phraseLeaks, windowLeaks } from './spoilerScan.ts';
 
 const { sec } = loadContent();
-// Never fetched: XML namespace names, and Phaser's console banner and game-config `url` text.
-const NOT_FETCHED = ['http://www.w3.org/2000/svg', 'http://www.w3.org/1999/xhtml', 'https://phaser.io', 'https://phaser.io/'];
+// Never fetched: XML namespace names, Phaser's console banner and game-config `url` text, and the case file page's
+// plain link to this repository (a link a visitor may follow; nothing on the page loads it).
+const NOT_FETCHED = ['http://www.w3.org/2000/svg', 'http://www.w3.org/1999/xhtml', 'https://phaser.io', 'https://phaser.io/',
+  'https://github.com/gloriamu0001/cat-of-styles'];
 /** The URLs in `text` that could reach the internet: anything but this machine and the NOT_FETCHED strings. */
 const externalUrls = (text: string) => [...text.matchAll(/https?:\/\/[^\s"'`()<>\\]*/g)].map((m) => m[0])
   .filter((u) => !/^https?:\/\/(localhost|127\.0\.0\.1)(?=[:/]|$)/.test(u) && !NOT_FETCHED.includes(u));
